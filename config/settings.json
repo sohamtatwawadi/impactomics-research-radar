@@ -1,0 +1,200 @@
+{
+  "schedule": {
+    "frequency": "daily",
+    "time_ist": "07:00",
+    "weekly_day": "mon"
+  },
+  "lookback_days": 7,
+  "min_relevance": 50,
+  "keep_threshold": 20,
+  "auto_summarise": true,
+  "max_summaries_per_run": 12,
+  "max_results_per_query": 40,
+  "ollama_model": "llama3.2:3b",
+  "sources": {
+    "pubmed": true,
+    "europepmc": true,
+    "biorxiv": true,
+    "medrxiv": true,
+    "crossref": true,
+    "openalex": true,
+    "competitors": true
+  },
+  "categories": [
+    {
+      "name": "Variant prioritisation & ranking",
+      "query": "\"variant prioritization\" OR \"variant prioritisation\" OR \"variant ranking\" OR \"gene prioritization\"",
+      "keywords": [
+        "variant prioritization",
+        "variant prioritisation",
+        "variant ranking",
+        "gene prioritization",
+        "gene prioritisation",
+        "candidate variant",
+        "exomiser",
+        "lirical",
+        "phen2gene"
+      ]
+    },
+    {
+      "name": "AI pathogenicity prediction",
+      "query": "\"pathogenicity prediction\" OR \"variant effect prediction\" OR \"missense variant\" AND (\"deep learning\" OR \"machine learning\" OR \"language model\")",
+      "keywords": [
+        "pathogenicity prediction",
+        "variant effect prediction",
+        "alphamissense",
+        "revel",
+        "cadd",
+        "deleteriousness",
+        "missense",
+        "protein language model",
+        "deep learning",
+        "machine learning"
+      ]
+    },
+    {
+      "name": "CNV & structural variants",
+      "query": "\"copy number variant\" OR \"copy number variation\" OR \"structural variant\" AND (interpretation OR detection OR calling)",
+      "keywords": [
+        "copy number variant",
+        "copy number variation",
+        "cnv",
+        "structural variant",
+        "sv calling",
+        "deletion",
+        "duplication",
+        "cnv interpretation",
+        "classifycnv"
+      ]
+    },
+    {
+      "name": "Clinical WGS / WES pipelines",
+      "query": "\"whole genome sequencing\" OR \"whole exome sequencing\" OR \"exome sequencing\" AND (clinical OR diagnostic OR pipeline)",
+      "keywords": [
+        "whole genome sequencing",
+        "whole-genome sequencing",
+        "whole exome sequencing",
+        "exome sequencing",
+        "wgs",
+        "wes",
+        "diagnostic yield",
+        "variant calling",
+        "bioinformatics pipeline",
+        "reanalysis"
+      ]
+    },
+    {
+      "name": "Rare disease & phenotype (HPO)",
+      "query": "\"rare disease\" AND (diagnosis OR phenotype OR \"human phenotype ontology\")",
+      "keywords": [
+        "rare disease",
+        "human phenotype ontology",
+        "hpo",
+        "phenotype-driven",
+        "mendelian",
+        "undiagnosed",
+        "deep phenotyping",
+        "genetic diagnosis"
+      ]
+    },
+    {
+      "name": "ACMG/AMP variant classification",
+      "query": "\"ACMG\" OR \"variant classification\" OR \"variant interpretation\" OR \"variants of uncertain significance\"",
+      "keywords": [
+        "acmg",
+        "amp guidelines",
+        "variant classification",
+        "variant interpretation",
+        "clingen",
+        "variant of uncertain significance",
+        "variants of uncertain significance",
+        "vus",
+        "clinvar"
+      ]
+    },
+    {
+      "name": "Splicing & non-coding variants",
+      "query": "\"splicing variant\" OR \"splice variant\" OR \"non-coding variant\" OR \"noncoding variant\" OR SpliceAI",
+      "keywords": [
+        "spliceai",
+        "splicing",
+        "splice variant",
+        "non-coding variant",
+        "noncoding variant",
+        "regulatory variant",
+        "deep intronic",
+        "rna-seq"
+      ]
+    },
+    {
+      "name": "Long-read sequencing",
+      "query": "\"long-read sequencing\" OR \"nanopore sequencing\" OR \"PacBio HiFi\"",
+      "keywords": [
+        "long-read",
+        "long read sequencing",
+        "nanopore",
+        "pacbio",
+        "hifi",
+        "optical genome mapping"
+      ]
+    },
+    {
+      "name": "Genomic foundation models & LLMs",
+      "query": "(\"large language model\" OR \"foundation model\" OR \"genomic language model\") AND (genomics OR variant OR clinical genetics)",
+      "keywords": [
+        "large language model",
+        "llm",
+        "foundation model",
+        "genomic language model",
+        "gpt",
+        "transformer",
+        "dna language model",
+        "agent"
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Exomiser",
+      "query": "Exomiser"
+    },
+    {
+      "name": "Emedgene (Illumina)",
+      "query": "Emedgene"
+    },
+    {
+      "name": "Franklin (Genoox)",
+      "query": "Franklin Genoox"
+    },
+    {
+      "name": "Fabric Genomics",
+      "query": "\"Fabric Genomics\" OR \"Fabric GEM\""
+    },
+    {
+      "name": "Moon (Diploid/Invitae)",
+      "query": "\"Moon\" AND \"Diploid\" AND variant"
+    },
+    {
+      "name": "Varsome / Saphetor",
+      "query": "VarSome"
+    },
+    {
+      "name": "QIAGEN Clinical Insight",
+      "query": "\"QIAGEN Clinical Insight\" OR \"QCI Interpret\""
+    }
+  ],
+  "rss_feeds": [],
+  "core_terms": [
+    "clinical",
+    "diagnostic",
+    "patients",
+    "germline",
+    "rare disease",
+    "exome",
+    "genome",
+    "variant",
+    "interpretation",
+    "pathogenic",
+    "benchmark"
+  ]
+}

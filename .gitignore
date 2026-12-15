@@ -1,0 +1,16 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+_site/
+
+# Secrets - never commit
+.env
+*.pem
+*.key
+
+# Runtime files
+data/.job.lock
+data/.tmp-*
+.DS_Store

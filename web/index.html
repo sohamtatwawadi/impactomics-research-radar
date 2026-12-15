@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ImpactOmics Research Radar</title>
+  <meta name="description" content="Research intelligence for clinical genomics: latest papers, AI summaries, reports.">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Radar">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <img src="icons/icon-192.png" alt="" width="28" height="28">
+      <span>ImpactOmics <b>Research Radar</b></span>
+    </a>
+    <span id="mode-badge" class="badge"></span>
+  </header>
+
+  <nav class="nav" id="nav">
+    <a href="#/" data-view="dashboard"><span class="ico">◉</span><span>Dashboard</span></a>
+    <a href="#/papers" data-view="papers"><span class="ico">▤</span><span>Papers</span></a>
+    <a href="#/assistant" data-view="assistant"><span class="ico">✦</span><span>Assistant</span></a>
+    <a href="#/reports" data-view="reports"><span class="ico">▦</span><span>Reports</span></a>
+    <a href="#/settings" data-view="settings"><span class="ico">⚙</span><span>Settings</span></a>
+  </nav>
+
+  <main id="app" class="main" aria-live="polite">
+    <p class="muted">Loading research database…</p>
+  </main>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
