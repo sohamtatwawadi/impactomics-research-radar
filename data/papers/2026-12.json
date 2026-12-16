@@ -6389,7 +6389,17 @@
   "sources": [
    "bioRxiv"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-16T03:34:31+00:00",
+   "key_findings": [
+    "PGRanker uses patient phenotype descriptions to seed a gene interaction network and refine the evidence to rank genes.",
+    "The method outperformed existing methods in various experiments, including Phen2Gene, CADA, and GADO.",
+    "PGRanker achieved the highest area under the Recall@10 curve in all four phenotype degradation experiments."
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "Researchers developed a new method called PGRanker to improve gene prioritization in Mendelian diseases by combining phenotype-driven causal gene prioritization with graph learning. The method uses patient phenotype descriptions to seed a gene interaction network and refine the evidence to rank genes. This approach outperformed existing methods in various experiments.",
+   "why_it_matters": "This method could matter for ImpactOmics products by providing a more accurate and efficient way to prioritize genes for rare diseases, leading to better diagnosis and treatment outcomes."
+  },
   "title": "PGRanker: Enhancing Phenotype Knowledge with Graph Learning for Mendelian Gene Prioritization",
   "url": "https://www.biorxiv.org/content/10.64898/2026.03.11.711106v3"
  },
