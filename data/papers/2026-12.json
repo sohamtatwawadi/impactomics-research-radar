@@ -149,6 +149,192 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43170588/"
  },
  {
+  "abstract": "Oculopharyngodistal myopathy is a group of rare, hereditary myopathies characterised by ptosis, external ophthalmoplegia, facial, pharyngeal and distal limb weakness and classically with rimmed vacuoles and intranuclear inclusions on muscle biopsy. Heterozygous CCG-CGG repeat expansions in the 5' UTR of six genes are known to cause OPDM, although only one (ABCD3) has been described in individuals of European ancestry. Here we identify heterozygous CGG expansions in the 5' UTR of TBC1D7, ranging from 87 to 160 repeat units, in six affected individuals from four unrelated families of European and mixed descent, establishing the repeat locus as a new cause of oculopharyngodistal myopathy. Population-scale long-read sequencing datasets showed that the TBC1D7 repeat locus is highly polymorphic in unaffected individuals - a recently recognised hallmark of pathogenic repeat loci - with most alleles containing non-expanded or only minimally expanded CAGCGG motifs, whereas all pathogenic alleles consisted of expanded pure CGG repeats. We furthermore investigate epigenetic regulation and repeat length variability at the repeat locus, demonstrating CGG repeat methylation as a plausible mechanism for the observed non-penetrance in one unaffected individual carrying a large repeat expansion, while in affected patients the repeat is unmethylated. Patient-derived fibroblasts demonstrate increased TBC1D7 expression, while muscle biopsies show characteristic p62-positive intranuclear inclusions, findings that suggest that TBC1D7-related OPDM shares pathogenic mechanisms with other OPDM-associated repeat expansion disorders. Our findings expand the genetic architecture of OPDM and support the emerging concept that pathogenicity at CCG-CGG loci is determined by repeat size, sequence composition and epigenetic state rather than repeat length alone. More broadly, they illustrate the power of methylation-aware long-read sequencing for the discovery and characterisation of non-coding repeat expansions in unresolved neuromuscular disease cohorts.",
+  "authors": [
+   "Van de Vondel L",
+   "Curro R",
+   "Facchini S",
+   "Xu IRL",
+   "De Winter J",
+   "Quartesan I",
+   "Monticelli A",
+   "Alonso-Jimenez A",
+   "De Ridder W",
+   "Bertini A",
+   "Alves G",
+   "Pizzuto F"
+  ],
+  "categories": [
+   "Long-read sequencing"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:36:04+00:00",
+  "doi": "10.1093/brain/awag430",
+  "first_source": "PubMed",
+  "id": "bda2dd5d91790715",
+  "is_preprint": false,
+  "journal": "Brain : a journal of neurology",
+  "matched": [
+   "long read sequencing",
+   "long-read"
+  ],
+  "pmid": "43196725",
+  "published": "2026-12-16",
+  "relevance": 26,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "A 5' untranslated region CGG expansion in TBC1D7 causes oculopharyngodistal myopathy.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43196725/"
+ },
+ {
+  "abstract": "PURPOSE: Extrachromosomal DNA (ecDNA) drives oncogene amplification, intra-tumoral heterogeneity, and therapy resistance across human cancers. Its prevalence and biological significance in pediatric rhabdomyosarcoma (RMS) remain poorly characterized. EXPERIMENTAL DESIGN: We characterize ecDNA across 101 whole-genome sequencing (WGS) samples from 82 pediatric RMS patients, including longitudinal ecDNA dynamics in 10 patients, and separately inferred ecDNA in a clinically annotated MSK-IMPACT cohort of 131 patients using a machine learning framework correlating findings. RESULTS: A total of 126 amplicons were identified across 63 RMS samples (62.4%), of which 48 (38.1%) were classified as ecDNA. ecDNA was detected in 45.2% of alveolar RMS (ARMS) and 28.3% of embryonal RMS (ERMS) and was significantly enriched for canonical oncogenes. The most frequently ecDNA-amplified genes were MYCN and genes within the 12q13-15 amplicon cluster (MDM2, CDK4, GLI1, DDIT3, YEATS4). Notably, ecDNA also served as the vehicle for driver fusion oncogene amplification in ARMS; most prominently PAX7::FOXO1 (6/7 cases), with PAX3::NCOA1 identified in one case. Longitudinal analysis revealed dynamic ecDNA evolution through gain, loss, retention, recombination, and remodeling into complex chromosomally integrated amplicons (focal amplification in neochromosomes). In the independent MSK-IMPACT cohort, ecDNA status was inferred with 89% accuracy in tumors with adequate purity. Importantly, ecDNA was an independent predictor of worse disease-specific survival in ERMS. CONCLUSIONS: ecDNA is the major mechanism of oncogene amplification in pediatric RMS and undergoes dynamic evolution during tumor progression. The observed association between ecDNA and poor outcome in ERMS supports ecDNA as a potential biomarker for risk stratification and therapeutic stratification.",
+  "authors": [
+   "Saoud C",
+   "Vanoli F",
+   "Vanderbilt C",
+   "Wang HM",
+   "Cimera R",
+   "Shukla NN",
+   "Pavisic J",
+   "Kung A",
+   "Wexler LH",
+   "Zhang Y",
+   "Koche RP",
+   "Antonescu CR"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.1158/1078-0432.CCR-26-2473",
+  "first_source": "PubMed",
+  "id": "b121932556970f1a",
+  "is_preprint": false,
+  "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+  "matched": [
+   "machine learning",
+   "wgs",
+   "whole genome sequencing",
+   "whole-genome sequencing"
+  ],
+  "pmid": "43197004",
+  "published": "2026-12-16",
+  "relevance": 21,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Extrachromosomal DNA Drives Oncogene Amplification in Pediatric Rhabdomyosarcoma and Predicts Inferior Survival in Embryonal Subtype.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43197004/"
+ },
+ {
+  "abstract": "Italian ryegrass (Lolium multiflorum) is a key temperate forage species underpinning livestock production in Europe. Genomic resources remain limited by its large, repetitive, and highly heterozygous genome. Here, we present a high-quality chromosome-scale genome assembly of the Swiss L. multiflorum ecotype Tremona, collected in 2008 in Ticino, Switzerland, and subsequently incorporated into recurrent breeding cycles in the Swiss breeding program. To address systematic assembly artefacts caused by unresolved haplotypes in our initial PacBio HiFi assembly, we developed ParaLies, a post-assembly tool that identifies and removes artefactual duplications based on sequence divergence while preserving true paralogous gene copies. ParaLies reduced the duplicated BUSCO rate from 16.91% to 6.72% without loss of bona fide genomic content. The resulting assembly has a contig N50 of 15.69 Mb and captures 94% of the 2.2-Gb genome size estimated by k-mer profiling. We further analyzed whole-genome resequencing data from Tremona, additional Swiss ecotypes, and publicly available North American germplasm. Tremona was genetically homogeneous, with no evidence of pronounced recent bottlenecks or substantial within-population structure, and was genetically distinct from the other Swiss ecotypes analyzed. Together, the Tremona genome and ParaLies provide valuable resources for L. multiflorum genomics and breeding and demonstrate a scalable approach for reducing haplotype-induced redundancy in highly heterozygous genomes.",
+  "authors": [
+   "Piat L",
+   "Herren G",
+   "Grieder C",
+   "Roulin AC"
+  ],
+  "categories": [
+   "CNV & structural variants",
+   "Long-read sequencing"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:36:04+00:00",
+  "doi": "10.1093/g3journal/jkag350",
+  "first_source": "PubMed",
+  "id": "a7d7c557980c6aad",
+  "is_preprint": false,
+  "journal": "G3 (Bethesda, Md.)",
+  "matched": [
+   "duplication",
+   "hifi",
+   "pacbio"
+  ],
+  "pmid": "43197911",
+  "published": "2026-12-16",
+  "relevance": 25,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "A chromosome-scale genome assembly of the Swiss Lolium multiflorum ecotype Tremona reveals a scalable method to purge spurious duplications.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43197911/"
+ },
+ {
+  "abstract": "Uterine fumarate hydratase (FH)-deficient smooth muscle tumors are a distinct subset of mesenchymal neoplasms characterized by remarkable morphologic diversity. Although inactivating mutations of the FH gene are the hallmark of these tumors, the presence of co-occurring molecular drivers beyond FH deficiency remains less defined. We aimed to comprehensively characterize the morphologic spectrum and confirm FH mutational status, while specifically investigating additional molecular features. We performed a detailed analysis of the clinical characteristics, morphology, and immunohistochemistry in 188 cases of FH-deficient uterine smooth muscle tumors, of which 70 cases underwent targeted next-generation sequencing (NGS). Histopathological evaluation revealed that tumors were frequently multiple and grossly indistinguishable from conventional leiomyomas. Microscopically, the majority of cases exhibited a constellation of characteristic features, including staghorn-shaped blood vessels, increased cellular density, eosinophilic cytoplasmic inclusions, prominent eosinophilic macronucleoli with perinucleolar halos, and scattered bizarre tumor cells. Focal edema was common, while mitotic activity was generally low and coagulative necrosis or infiltrative growth was absent. A combination of at least three of these features was present in over 90% of cases. Immunohistochemically, loss of FH expression and positive 2SC staining were observed in the majority of cases. Clinical data revealed that younger age, family history of uterine leiomyomas, and recurrent disease were significant indicators suggestive of hereditary predisposition. Germline FH mutations were detected in 27.1% (19/70) of sequenced cases, with 12 cases harboring class ≥ 4 variants and 7 cases carrying variants of uncertain significance (VUS). Patients with germline FH mutations were predominantly diagnosed between 26 and 30 years of age, with none over 40. Notably, in the FH-non-germline (FH-NG) group, we identified concurrent germline mutations in POLD1, MAP3K1, ERCC4, BLM, PDGFRB, and PKHD1. Several morphological features, including staghorn-shaped blood vessels and increased cellular density, were at least as common as prominent eosinophilic macronucleoli with perinucleolar halos, and none of these features alone reliably distinguishes FH-deficient leiomyomas. Histomorphology and immunohistochemistry cannot distinguish patients with germline FH mutations from those without. Patients with germline FH mutations were younger and had a higher percentage of family history and recurrence risk than those without. Molecular testing is essential to identify this subgroup due to their elevated recurrence risk, association with HLRCC syndrome in a subset of patients, and potential fertility needs. Furthermore, the co-occurring mutations identified in FH-mutant tumors are most likely passenger events without biological significance in FH-deficient uterine leiomyomas. Importantly, a negative FH genetic test does not exclude recurrence risk, and FH-NG patients-especially those with young age at onset or concerning morphological features-should undergo rigorous imaging surveillance. These findings expand our understanding of the clinical and genomic landscape of FH-deficient uterine tumors and reinforce the essential role of genetic counseling and germline testing in patient management.",
+  "authors": [
+   "Huang Z",
+   "Zhai B",
+   "Xu Y",
+   "Xu C",
+   "Ping G",
+   "Song G",
+   "Ding Y",
+   "Wang C"
+  ],
+  "categories": [
+   "ACMG/AMP variant classification"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:31+00:00",
+  "doi": "10.1007/s00428-026-04770-1",
+  "first_source": "PubMed",
+  "id": "8c6471567ee4a657",
+  "is_preprint": false,
+  "journal": "Virchows Archiv : an international journal of pathology",
+  "matched": [
+   "variants of uncertain significance",
+   "vus"
+  ],
+  "pmid": "43193666",
+  "published": "2026-12-16",
+  "relevance": 22,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Clinicopathological and molecular characteristics of fumarate hydratase-deficient uterine leiomyomas: A study of 188 cases.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193666/"
+ },
+ {
+  "abstract": "We report a Taiwanese male infant who had developmental delay beginning at 4 months and focal seizures at 6 months, receiving singleton whole-genome sequencing followed by parental segregation analysis, and identifying novel biallelic variants in TRAPPC12. Phenotypic and genotypic features of all published cases with TRAPPC12-related progressive childhood encephalopathy were reviewed. Among seven reported cases, including the present case, the median age at disease onset was 4 months. The most common three clinical manifestations were early developmental delay (7/7), followed by seizures (6/7) with prominent myoclonic activity, and microcephaly (5/7). Distinctive neuroimaging features consisted of predominant supratentorial involvement with progressive cerebral atrophy (6/7), simplified frontal gyri (6/7), and corpus callosum abnormalities (5/7). Follow-up neurological outcomes revealed that 6 of 7 affected individuals were non-ambulatory and non-verbal. Eight causative TRAPPC12 variants in six families were documented across diverse ethnic backgrounds. This study contributed two novel biallelic TRAPPC12 variants affecting opposite splice-recognition elements of exon 8: a maternal exon-terminal coding variant, c.1677G > T (p.(Lys559Asn)), and a paternal intronic variant, c.1604-6T > A, both of which impaired RNA splicing. This study expands the known mutational spectrum of this ultra-rare disorder and highlights the importance of comprehensive variant analysis, including assessment of potential splicing effects even for variants that initially appear to be missense.",
+  "authors": [
+   "Tsai CR",
+   "Chi CS",
+   "Lee HF"
+  ],
+  "categories": [
+   "Splicing & non-coding variants",
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.1002/ajmg.a.70392",
+  "first_source": "PubMed",
+  "id": "82536575f0a567ee",
+  "is_preprint": false,
+  "journal": "American journal of medical genetics. Part A",
+  "matched": [
+   "missense",
+   "splicing",
+   "whole genome sequencing",
+   "whole-genome sequencing"
+  ],
+  "pmid": "43196303",
+  "published": "2026-12-16",
+  "relevance": 36,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Novel Biallelic Variants Disrupt RNA Splicing in TRAPPC12-Related Progressive Childhood Encephalopathy: A Case Report and Literature Review.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43196303/"
+ },
+ {
   "abstract": "BackgroundThe relationship between inherited cancer susceptibility and the tumor immune microenvironment remains incompletely understood. We investigated whether germline pathogenic or likely pathogenic (P/LP) variant carriers share tumor transcriptomic features across cancer types and whether similar profiles occur in patients with coding variants of uncertain significance (VUS). Patients and methodsWe integrated germline whole-exome sequencing, clinical data, and tumor RNA sequencing from a pan-cancer cohort enrolled in 2011-2023. Variants across 78 cancer-predisposition genes informed hierarchical patient classification. The primary analysis compared P/LP carriers with benign/likely benign or no retained variant controls, adjusting for cancer type, age at specimen collection, sex, and tumor purity, as applicable. Differential expression and Gene Ontology (GO) enrichment characterized biological programs. A GO-guided elastic-net model assessed exploratory VUS similarity conditional on a discovery-selected panel. ResultsThe cohort comprised 2,392 patients across 14 cancer types, including 235 P/LP carriers (9.8%) and 1,988 VUS patients (83.1%). P/LP variants occurred across 38 genes. The primary comparison included 223 samples and identified 5,111 differentially expressed genes at a false discovery rate 1, 2,158 were downregulated and 347 upregulated. Enrichment highlighted humoral immunity, immunoglobulin complexes, antigen binding, and chemokine functions. Reduced immunoglobulin-associated expression accompanied lower CCL19 and CCL21 expression. Using a GO-guided gene panel derived from this comparison, we assessed whether tumors from patients with coding VUS resembled the P/LP-associated transcriptional profile. Among 540 scored coding-VUS patients, 58 (10.7%) showed high P/LP similarity across 13 cancer types, carrying 71 coding VUS observations across 39 genes. Selected coding VUS involved BRCA2, ATM, and BARD1 in breast cancer; POLE, MSH6, and NTHL1 in colorectal cancer; POLE in endometrial cancer; MET and CHEK2 in kidney cancer; FLCN, POLD1, and MBD4 in papillary thyroid carcinoma; MITF in melanoma; and PALB2, BRCA1, and BARD1 in lung cancer. A MEN1 VUS occurred in a patient with pulmonary carcinoid.ConclusionsP/LP carrier status was associated with attenuated humoral and lymphocyte-recruitment programs, suggesting an immune-desert-like transcriptional profile. If independently and prospectively validated, this signature detected in biopsy or surgical tissue could complement clinical criteria to guide referral for germline testing, potentially informing preventive strategies for patients and relatives when an actionable hereditary predisposition is confirmed. In VUS carriers, transcriptomic similarity may guide functional investigation but does not establish variant pathogenicity",
   "authors": [
    "Tancredi Didier BAZAN RUSSO"
@@ -179,6 +365,131 @@
   "summary": null,
   "title": "A Pan-Cancer Transcriptomic Signature Suggestive of an Immune-Desert Phenotype in Carriers of Germline Pathogenic and Likely Pathogenic Variants",
   "url": "https://hdl.handle.net/10447/723447"
+ },
+ {
+  "abstract": "Although recent progress in prenatal genomics has advanced knowledge on fetal genetic disorders, limited diversity in large studies hinders our understanding of fetal phenotypes in some groups, such as Latinos. Deep fetal phenotyping and access to genetic testing in Latin America are scarce. This study introduces a private prenatal genetic program serving a population with predominantly Amerindian ancestry in Southeast Mexico. This retrospective cohort study involved patients requiring prenatal genetic diagnosis. Overall, 91 diagnostic procedures (72 amniocentesis, 9 chorionic villus samplings, and 10 terminations of pregnancy) were performed. Patients were evaluated by maternal-fetal medicine specialists and were referred for clinical genetics consultation to optimize testing. Various genetic testing methods were used, including karyotyping, microarray analysis, rapid FISH for common trisomies, gene panels, and exome sequencing. Trisomy 18 was the most frequent cytogenetic abnormality. Pathogenic or likely pathogenic variants were detected in 25% of the exome-sequencing pregnancies, while definitive diagnoses were achieved in 70% of patients with terminations of pregnancy. Our findings highlight the challenges in establishing a prenatal diagnosis program in the private sector of a developing country. They also provide insights into prenatal manifestations of genetic syndromes and expand the spectrum of phenotypes associated with well-characterized disorders.",
+  "authors": [
+   "Piña-Aguilar RE",
+   "Araiza-Illán MA",
+   "Barrón-de la Cruz VM",
+   "Martínez-León AA",
+   "Ortegón-López A",
+   "Molina-Queb CR",
+   "Salazar-Oroz A",
+   "Guzmán-González E",
+   "Paz-Cervantes D",
+   "Burgos-Mora LE",
+   "Patrón-Vázquez MA",
+   "Pacheco-León S"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.1002/ajmg.c.70046",
+  "first_source": "PubMed",
+  "id": "5998c321897e2ce5",
+  "is_preprint": false,
+  "journal": "American journal of medical genetics. Part C, Seminars in medical genetics",
+  "matched": [
+   "exome sequencing",
+   "genetic diagnosis"
+  ],
+  "pmid": "43196289",
+  "published": "2026-12-16",
+  "relevance": 28,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Development of a Diagnostic Prenatal Genomics Program in Southeastern Mexico: Insights Into Fetal Presentation of Genetic Syndromes in the Latino Population.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43196289/"
+ },
+ {
+  "abstract": "OBJECTIVE: To define the clinical and genetic features of KCNJ10-associated paroxysmal kinesigenic dyskinesia (PKD) in a multicenter cohort and to review published cases. METHODS: We screened KCNJ10 in 138 patients with PKD recruited from four neurological centers in Central China, including 68 patients with sporadic PKD and 70 patients from 31 families with familial PKD. Whole-exome sequencing followed by Sanger validation was performed, and available relatives underwent segregation analysis. Candidate variants were assessed using population-frequency data, in silico prediction, ACMG/AMP classification, evolutionary conservation, MetaDome analysis, and AlphaFold-based structural modeling. RESULTS: Five missense variants were identified: c.323G>A (p.Cys108Tyr), c.538C>A (p.Arg180Ser), c.584G>T (p.Cys195Phe), c.677G>T (p.Gly226Val), and c.812G>A (p.Arg271His). Overall, KCNJ10 variants were detected in 11 patients. Two variants (p.Cys108Tyr and p.Gly226Val) were classified as likely pathogenic, two (p.Arg180Ser and p.Cys195Phe) as variants of uncertain significance, and p.Arg271His as likely benign. Patients typically showed adolescent onset, brief kinesigenic dystonic attacks, frequent aura, preserved consciousness, and good response to carbamazepine. Structural analysis suggested that several variants may affect conserved residues in Kir4.1, while local hydrogen-bond networks changes were displayed only for p.Cys108Tyr and p.Arg180Ser. A review including 39 reported patients and 11 present patients showed broadly similar clinical patterns. CONCLUSIONS: These findings expand the clinical and mutational spectrum of KCNJ10-associated PKD and support cautious, evidence-based interpretation of recurrent variants.",
+  "authors": [
+   "Liu D",
+   "Liu J",
+   "Huang F",
+   "Qi Q",
+   "Chen W",
+   "Jiang J",
+   "Jiang N",
+   "Sun J",
+   "Liu X",
+   "Huang H",
+   "Zhu J",
+   "Huang H"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines",
+   "ACMG/AMP variant classification"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.14802/jmd.26191",
+  "first_source": "PubMed",
+  "id": "51f97da68cf0a6e8",
+  "is_preprint": false,
+  "journal": "Journal of movement disorders",
+  "matched": [
+   "acmg",
+   "candidate variant",
+   "exome sequencing",
+   "missense",
+   "variants of uncertain significance",
+   "whole exome sequencing"
+  ],
+  "pmid": "43194375",
+  "published": "2026-12-16",
+  "relevance": 31,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "KCNJ10-Associated Paroxysmal Kinesigenic Dyskinesia: Clinical and Genetic Features From a Multicenter Study and Literature Review.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43194375/"
+ },
+ {
+  "abstract": "Extranodal marginal zone lymphoma (EMZL) of mucosa-associated lymphoid tissue (MALT) is the most common subtype of MZL. The genomic landscape of EMZL has been mostly evaluated by targeted DNA sequencing with limited transcriptomic data. To address this gap, we accrued a cohort of 175 patients with pretreatment EMZL tumors involving 17 anatomic locations as part of the Atlas of Blood Cancer Genomes project. The most common anatomic locations were ocular adnexa (n = 35), gastric (n = 25, including 6 positive for Helicobacter pylori), salivary glands (n = 25), and lungs (n = 24). We performed whole exome sequencing followed by targeted sequencing of potential candidate driver genes, as well as copy number and whole transcriptome analyses. We confirmed the presence of mutations in genes that play a role in epigenomics/chromatin modifications and NOTCH, B-cell receptor and NF-κB signaling. We also found mutations in genes regulating DNA repair in 66% of EMZLs and mutations in previously unreported genes. We show that most mutations are not preferentially found in certain anatomic sites. Gene expression profiling demonstrated that the majority of gastric EMZL (regardless of H. pylori infection status) clustered together, while gene expression profiles across the remaining sites were less distinctive. Site-specific differences in tumor microenvironment were observed, especially in gastric EMZL. Our study holistically characterizes the genomic and transcriptomic landscape of EMZL originating in different anatomical sites and demonstrates the similarity of EMZL across these sites with the exception of gastric EMZL. This data will be an invaluable resource to inform future diagnostic and therapeutic strategies.",
+  "authors": [
+   "Lossos IS",
+   "Biral LPA",
+   "Thakkar D",
+   "Ondrejka S",
+   "Hsi ED",
+   "Pedersen MØ",
+   "Gang AO",
+   "Xu M",
+   "Arildsen MAT",
+   "Kovach A",
+   "Koff JL",
+   "Jaye D"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.1002/ajh.70574",
+  "first_source": "PubMed",
+  "id": "3623a5fa3ea30731",
+  "is_preprint": false,
+  "journal": "American journal of hematology",
+  "matched": [
+   "exome sequencing",
+   "whole exome sequencing"
+  ],
+  "pmid": "43194682",
+  "published": "2026-12-16",
+  "relevance": 22,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Genomic and Transcriptomic Analyses Reveal Site-Specific and Shared Alterations in Extranodal Marginal Zone Lymphoma.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43194682/"
  },
  {
   "abstract": "In protein-coding genes, codon usage creates a three-nucleotide periodicity in coding regions that is largely absent in introns. Many sequence-based splicing predictors are sensitive to this pattern, causing reading frame bias that impairs variant-effect prediction. To mitigate this, we propose LORIS, a strategy that fine-tunes models on long non-coding RNAs, which are also spliced but subject to weaker coding constraints. LORIS reduced bias across different models and improved variant-effect prediction in 22 of 25 model-benchmark comparisons.",
@@ -932,7 +1243,17 @@
   "sources": [
    "OpenAlex"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-17T01:49:22+00:00",
+   "key_findings": [
+    "Artificial Intelligence has emerged as a transformative technology with both opportunities and security challenges.",
+    "Generative AI and Large Language Models are vulnerable to security risks, including data poisoning, training data manipulation, and model extraction.",
+    "Agentic AI systems pose emerging security challenges, including agent architectures, decision-making processes, and autonomous execution risks."
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "This paper discusses the security and trust of AI systems, including Generative and Agentic AI, and their potential vulnerabilities to data privacy, model integrity, and unauthorised access. The authors aim to provide a comprehensive understanding of the principles, technologies, and security mechanisms associated with contemporary AI systems. The book covers various topics, including AI safety, responsible governance, and cybersecurity engineering, to develop secure, reliable, and trustworthy intelligent applications.",
+   "why_it_matters": "This research is crucial for ImpactOmics as it highlights the importance of securing and trusting AI systems, which is essential for the development of clinical variant-interpretation and variant-prioritisation software that relies on AI technologies. Ensuring the security and trustworthiness of AI systems is vital for the reliable and accurate interpretation of genomic variants in rare diseases."
+  },
   "title": "AI Security and Trust: Securing Generative and Agentic AI Systems",
   "url": "https://doi.org/10.5281/zenodo.24455480"
  },
@@ -1240,6 +1561,41 @@
   "url": "https://europepmc.org/article/PPR/PPR1393119"
  },
  {
+  "abstract": "This single-center prospective study investigated the efficacy and safety of topical sirolimus gel in the treatment of superficial vascular anomalies in pediatric patients. Patients with superficial vascular malformations were treated with 0.2% sirolimus gel. Treatment efficacy was evaluated using an international four-level classification system, incorporating both imaging examination and subjective evaluation. Safety monitoring was conducted throughout the study. For the statistical evaluation, quantitative data (expressed as mean ± SD) underwent paired comparisons, and ordinal variables were assessed for distributional shifts. A p-value under 0.05 was considered statistically significant. The study comprised 16 children (13 boys, 3 girls; median age 8.67, range 1-12.58 years) presenting with either venous-lymphatic (n = 8) or pure lymphatic (n = 8) malformations. While half of the lesions affected the lower limbs, others were located on the axilla, shoulder, neck, mandible, scrotum, or glans penis. Whole-exome sequencing in six patients revealed pathogenic mutations in PIK3CA (n = 4), PTEN (n = 1), and CELSR1 (n = 1). By 6 months, every patient had improved: 12 reached Grade IV, 2Grade III and 2 Grade II. These visual assessments were corroborated by Color Doppler ultrasound, which recorded significant decreases in lesion length, width, and thickness (all p < 0.05). Alongside these physical improvements, mean CDLQI scores dropped notably from 4.44 ± 2.84 to 1.75 ± 0.78 (p < 0.001), indicating a major boost in quality of life. No severe adverse events were observed. In this exploratory single-arm study, topical 0.2% sirolimus gel was well tolerated and was associated with clinical and ultrasonographic improvement of superficial VMs in children. Randomized placebo-controlled trials are needed to confirm these findings.",
+  "authors": [
+   "Sun J",
+   "He R",
+   "Jia Y",
+   "Li K",
+   "Ma L",
+   "Xu Z",
+   "Zhang B"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.1111/1346-8138.70604",
+  "first_source": "PubMed",
+  "id": "3d61b575a4d84d4b",
+  "is_preprint": false,
+  "journal": "The Journal of dermatology",
+  "matched": [
+   "exome sequencing",
+   "whole exome sequencing"
+  ],
+  "pmid": "43194489",
+  "published": "2026-12-15",
+  "relevance": 22,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Topical 0.2% Sirolimus Gel for Superficial Vascular Malformation in Children.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43194489/"
+ },
+ {
   "abstract": "Task-specific RNA deep learning models predict translation, structure, splicing, and chemical modification of RNA from sequence, and RNA foundation models produce information-rich embeddings that can be used as features for many prediction tasks. Each model depends on its own environment, input format, weights, and license, making them hard to run, compare, or check. Here we present RNA Zoo, a Nextflow pipeline that packages 23 RNA deep learning models, 13 task-specific models and 10 foundation models, and allows running them from one interface in tailored containers on CPU or GPU. We used this framework to compare models for similar tasks and to interrogate what foundation-model embeddings encode. We found that for five of nine models, GC content and 3-mer frequencies predicted most of the variance of the embeddings. We explored the use of embeddings as inputs for predictive tasks and found that the best frozen embeddings with a linear head separated coding from noncoding transcripts better than an established coding-potential tool when length and GC content were matched. We also found that small classifier heads with embedding inputs predicted benchmark modification sites better than matched one-hot models and a dedicated supervised model. RNA Zoo makes applying, testing, and benchmarking these models straightforward, and containerization makes this work portable and easy to expand.",
   "authors": [
    "Malekos, E.",
@@ -1337,11 +1693,12 @@
    "deep learning",
    "foundation model"
   ],
-  "pmid": null,
+  "pmid": "43193649",
   "published": "2026-12-15",
   "relevance": 38,
   "sources": [
-   "OpenAlex"
+   "OpenAlex",
+   "PubMed"
   ],
   "summary": null,
   "title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction",
@@ -4044,6 +4401,36 @@
   "url": "https://doi.org/10.3389/fgene.2026.2020344"
  },
  {
+  "abstract": "PURPOSE: To report a case of retinal dystrophy with extensive macular atrophy and a pseudodrusen-like phenotype harboring a heterozygous high-temperature requirement A serine peptidase 1 (HTRA1) variant and discuss its potential pathogenic implications. OBSERVATIONS: A male patient diagnosed with dry age-related macular degeneration developed bilateral central visual impairment in his late 40s and was followed up for many years. Multimodal imaging revealed diffuse pseudodrusen-like deposits and progressive, vertically elongated macular atrophy. Whole-exome sequencing identified a complex heterozygous frameshift variant in the HTRA1 gene. Although causality could not be established, genetic findings prompted diagnostic reconsideration. CONCLUSION AND IMPORTANCE: This case suggests that an extensive macular atrophy with pseudodrusen-like imaging pattern may represent a shared phenotypic endpoint of heterogeneous retinal disorders. Heterozygous loss-of-function variants in HTRA1 may contribute to adult-onset retinal degeneration; however, a definitive causality cannot be confirmed.",
+  "authors": [
+   "Kominami T",
+   "Amari H"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.2147/IMCRJ.S650484",
+  "first_source": "PubMed",
+  "id": "c6a0de22be6286a2",
+  "is_preprint": false,
+  "journal": "International medical case reports journal",
+  "matched": [
+   "exome sequencing",
+   "whole exome sequencing"
+  ],
+  "pmid": "43195823",
+  "published": "2026-12-11",
+  "relevance": 22,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Retinal Dystrophy Mimicking Extensive Macular Atrophy and Pseudodrusen-Like Appearance in a Patient Harboring a Complex Heterozygous HTRA1 Variant.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43195823/"
+ },
+ {
   "abstract": "The diploid ascomycetous yeast Candida parapsilosis accounts for an increasing proportion of invasive Candida infections, highlighting the need for improved genome resources to support studies of pathogenesis and antifungal drug resistance. Here, a Pacific Biosciences (PacBio) HiFi read set was used to generate a collapsed haploid nuclear genome assembly and to explore phased diploid genome structure for C. parapsilosis strain CDC 317, the strain used for the current GenBank reference assembly. The assembly read set represented ~50× genome coverage and had a mean read length of 22.1 kb, with 96.4% of read bases with FASTQ quality scores ≥Q60. The collapsed HiFi assembly resolved eight telomere-bounded nuclear chromosomes and revealed a translocation artefact between chromosomes 4 and 5 in the reference assembly. Comparisons between haplotype-resolved assemblies confirmed high nucleotide-level homozygosity between homologous chromosomes, while revealing previously unrecognized localized structural heterozygosity on chromosome 8. Additional haplotype-level sequence variation occurred in genes encoding large, repeat-rich cell-surface glycoproteins. These results refine the understanding of the CDC 317 genome structure and provide HiFi read and assembly resources to support studies of C. parapsilosis clinically relevant traits.",
   "authors": [
    "Hoyer LL",
@@ -5624,6 +6011,34 @@
   "url": "https://doi.org/10.64898/2026.12.10.26369913"
  },
  {
+  "abstract": "BACKGROUND: Gene regulatory network (GRN) inference from single-cell foundation models produces dense attention-derived edge rankings, yet evaluation typically relies on a single reference database whose biases are poorly characterized. No systematic framework exists for testing these edges against multiple independent sources of biological evidence. RESULTS: We present a three-modality external validation framework that tests foundation-model GRNs against functional perturbation evidence from Perturb-seq, physical binding data from five ChIP-seq atlases, and phenotypic dependencies from genome-wide CRISPR screens (DepMap). For perturbation bridging, attention-derived edges reach 87.4 × enrichment over random against canonical references, but only 24.3% of perturbations carry nonzero recall and cross-regime rank agreement is weak (Spearman ρ = 0.449, 95% bootstrap CI [ - 0.15, 0.86]). An in-silico-perturbation edge source derived from the same model recovers substantially more perturbation-supported edges than attention (768 vs. 182 against the canonical reference; 25 vs. 4 against an independent reference) at comparable per-edge enrichment, although absolute precision stays low. A second foundation model (Geneformer) and classical baselines (co-expression, GRNBoost2) behave similarly, so the pattern is not specific to scGPT. For ChIP-seq support, a method-conditioned null finds 11 of 30 method-atlas pairs significant (both ENCODE atlases; enrichment 1.24-1.48 × ), but a source-conditioned null removes all significance, revealing null-family dependence. For essential-gene agreement, immune-tissue DepMap data (release 25Q3) show enrichment of Polycomb regulators EZH2 and SUZ12 (lineage-conditioned dependency-prevalence permutation z = 5.51 and 5.11; Benjamini-Hochberg q = 0.016), while lung and kidney yield no significant TFs. CONCLUSIONS: External support for foundation-model GRNs is narrow, tissue-specific, and highly sensitive to methodological choices, and these properties hold across a panel of eight foundation models spanning six architectures-no model recovers regulatory edges above chance by more than a slim margin, and the best models are statistically indistinguishable-and are matched by classical baselines. The validation modalities are largely non-redundant-two of three pairwise correlations are near zero and no individual edge is corroborated by more than one modality-meaning single-reference evaluation is unreliable. We propose a standardized \"external validation card\"-reported both per method and, in a more granular form, per individual edge-for multi-modal reporting as a practical step toward more honest GRN assessment. CLINICAL TRIAL NUMBER: Not applicable.",
+  "authors": [
+   "Kendiukhov I"
+  ],
+  "categories": [
+   "Genomic foundation models & LLMs"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:36:19+00:00",
+  "doi": "10.1186/s12859-026-06764-x",
+  "first_source": "PubMed",
+  "id": "83e1577861ab3de8",
+  "is_preprint": false,
+  "journal": "BMC bioinformatics",
+  "matched": [
+   "foundation model"
+  ],
+  "pmid": "43193895",
+  "published": "2026-12-10",
+  "relevance": 35,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "External biological validation of foundation-model gene regulatory networks: perturbation bridging, ChIP-Seq binding support, and essential-gene agreement.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193895/"
+ },
+ {
   "abstract": "Short-read amplicon sequencing is widely used for fungal surveys but can limit taxonomic resolution. Long-read sequencing recovers the full internal transcribed spacer (ITS) region and may improve ecological and taxonomic inference. Here, we conducted a paired comparison of Illumina ITS2 and PacBio HiFi full-length ITS sequencing using identical DNA extracts from built-environment air and surface samples (n = 68) collected from homes, a dormitory, and laboratories. Both data sets were classified using the same algorithm and reference database. We performed paired analyses, in silico ITS2 trimming of long-read sequences, and cross-platform amplicon sequence variant (ASV) mapping. Full-length ITS provided higher taxonomic resolution, assigning a greater fraction of ASVs at the family (98% vs. 87%) and species (42% vs. 32%) levels than ITS2 (paired Wilcoxon q = 0.002). Shannon diversity was similar between pipelines, whereas richness metrics were consistently higher for full-length ITS. Beta-diversity analyses revealed broadly comparable community-level patterns, although full-length ITS showed stronger sample-type- and location-associated structure (permutational multivariate analysis of variance [PERMANOVA] R² ≥ 0.06, P = 0.0001). In silico ITS2 trimming reduced these differences, indicating that amplicon length is a major contributor to enhanced taxonomic resolution and ecological inference. Cross-platform mapping showed extensive one-to-many relationships between ITS2 and full-length ITS ASVs, consistent with increased sequence resolution in long-read data. Together, these results show that ITS2 provides robust community-level profiling, whereas full-length ITS improves richness estimates and taxonomic resolution. Taxon-specific differences in detection suggest that primer targeting, in addition to amplicon length, contributes to divergence between pipelines. This paired comparison provides practical guidance for selecting fungal amplicon sequencing strategies in built-environment mycobiome (MoBE) studies.IMPORTANCEFungal communities in built environments influence indoor air quality and human exposure, yet their characterization depends strongly on sequencing strategy. This study provides a controlled, paired comparison of short-read ITS2 and long-read full-length ITS sequencing, showing that differences in amplicon length substantially contribute to variation in taxonomic resolution and ecological inference. While both approaches yield comparable community-level patterns, full-length ITS improves richness estimates, species-level assignment, and environmental discrimination by resolving sequence variation collapsed in ITS2 surveys. By integrating paired diversity analyses, in silico ITS2 trimming, and cross-platform ASV mapping, this work enables direct evaluation of the effects of amplicon length and primer targeting on fungal community profiling. Importantly, improved species-level resolution may provide more informative taxonomic context for fungi with known pathogenic, allergenic, or toxigenic potential, while DNA-based detection alone does not establish viability, functional activity, or health risk.",
   "authors": [
    "Dong M",
@@ -6914,7 +7329,17 @@
   "sources": [
    "OpenAlex"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-17T01:47:46+00:00",
+   "key_findings": [
+    "Classification concordance was 85.1% among Saudi submitters, 80.6% between Saudi and non-Saudi submitters",
+    "Only 4.0% of variants were shared by multiple Saudi accounts, while 40.3% were exclusively represented by Saudi accounts",
+    "Variants of uncertain significance accounted for 39.5% of Saudi SCVs and 53.9% of submissions associated with exclusively represented variants"
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "This study analyzed the consistency of genomic variant classification among Saudi and non-Saudi ClinVar submitters. It found that there was substantial concordance in classification, but also some clinically relevant discrepancies. The study aimed to identify patterns in submission concentration and classification concordance to improve consistency in variant interpretation.",
+   "why_it_matters": "These findings could inform the development of more accurate and consistent variant-interpretation tools, such as those used by ImpactOmics, to improve patient outcomes in rare diseases and precision medicine."
+  },
   "title": "A Submission-Level Analysis of Variant Classification and Concordance Among Saudi and Non-Saudi ClinVar Submitters",
   "url": "https://doi.org/10.3390/genes17121589"
  },
@@ -7344,7 +7769,17 @@
   "sources": [
    "OpenAlex"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-17T01:45:52+00:00",
+   "key_findings": [
+    "Exome sequencing identified 45 candidate variants in 41 epilepsy-associated genes",
+    "The diagnostic yield was 30% (95% CI 12–54%)",
+    "Two diagnostic genes were absent from the original panels"
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "Researchers performed exome sequencing on 20 Chilean children with drug-resistant epilepsy to identify genetic causes. They found 45 candidate variants in 41 epilepsy-associated genes, leading to a diagnostic yield of 30%. The study highlights the limitations of gene panels and the importance of local interpretation and reanalysis.",
+   "why_it_matters": "This study's findings could inform the development of more effective and efficient genetic diagnostic tools for rare diseases, such as ImpactOmics' products, by highlighting the importance of local interpretation and reanalysis in achieving diagnostic yields."
+  },
   "title": "Beyond Gene Content: Exome Sequencing in Panel-Negative Chilean Children with Drug-Resistant Epilepsy",
   "url": "https://doi.org/10.3390/ijms272411165"
  },
@@ -8531,7 +8966,17 @@
   "sources": [
    "OpenAlex"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-17T01:47:19+00:00",
+   "key_findings": [
+    "Feline fibrosarcoma has a high level of genomic diversity, with 1,562 structural variants identified across three tumours.",
+    "Deletions were the most common type of structural variant, while insertions and duplications were less frequent.",
+    "Each tumour had a unique set of genes and functional processes affected by structural variants."
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "Researchers analyzed the genetic landscape of feline fibrosarcoma using whole-genome sequencing, identifying 1,562 structural variants across three tumours. The study found that deletions were the most common type of structural variant, and that each tumour had a unique set of genes and functional processes affected. The results provide insight into the genomic diversity of this disease.",
+   "why_it_matters": "These findings could inform the development of more accurate and personalized diagnostic tools for feline fibrosarcoma, which could have implications for ImpactOmics' clinical variant-interpretation and variant-prioritisation software."
+  },
   "title": "Whole-Genome Sequencing Reveals Heterogeneous Structural Variant Landscapes in Feline Fibrosarcoma",
   "url": "https://doi.org/10.21203/rs.3.rs-11900374/v1"
  },
@@ -8770,6 +9215,38 @@
   "summary": null,
   "title": "Rare disease research in the multi-omics era and the need for innovative data integration frameworks.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43150354/"
+ },
+ {
+  "abstract": "UNLABELLED: Identifying antimicrobial resistance genes (ARGs) in complex metagenomic samples is challenging. Therefore, assembly-free methods using long-read sequencing became popular. Here, we developed a Nextflow-implemented pipeline that identifies an ARG and leverages the full read to assign taxonomy. The workflow was compared to two other long-read ARG classifiers and validated by an in silico created ONT library that mimics different basecalling models. The high accuracy (HAC) library resulted in >95% correct ARG classification. HAC and super accuracy models correctly labelled 99% of reads with an ARG as ARG-containing (sensitivity). Taxonomic classification was highly species-dependent but was unaffected by masking ARGs into an N-region. When applying the workflow to a real-world dataset, many ARG-containing reads were identified that reveals new patterns in the data. Taken together, HAC basecalling is sufficient for accurately identifying ARGs. Although taxonomic assignment from raw reads is difficult, this workflow demonstrates efficacy for low-prevalent environmental settings. AVAILABILITY & IMPLEMENTATION: The workflow is freely available on GitLab under the GPLv3 license https://git.wur.nl/implementationandstandardisation/WBVR-contextidentification.",
+  "authors": [
+   "Dijkstra TRJ",
+   "Harders F",
+   "Valcek A",
+   "Schokker D"
+  ],
+  "categories": [
+   "Long-read sequencing"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:36:04+00:00",
+  "doi": "10.46471/gigabyte.201",
+  "first_source": "PubMed",
+  "id": "5689f86e06be4768",
+  "is_preprint": false,
+  "journal": "GigaByte (Hong Kong, China)",
+  "matched": [
+   "long read sequencing",
+   "long-read"
+  ],
+  "pmid": "43195516",
+  "published": "2026-12-07",
+  "relevance": 29,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43195516/"
  },
  {
   "abstract": "OBJECTIVE: To characterize the clinical, epidemiological, and genetic aspects of patients with a clinical diagnosis and/or family history suggestive of hereditary breast and ovarian cancer syndrome who received genetic counseling and testing at a specialized private healthcare service in Minas Gerais, Brazil. METHODS: This cross-sectional study included 275 patients with clinical criteria or a family history suggestive of hereditary breast and ovarian cancer syndrome who sought oncogenetic services between 2017 and 2022. Sociodemographic, tumor-related, and family history data were collected and analyzed using descriptive and bivariate analyses. RESULTS: Genetic testing was performed in 80.3% of patients, with higher uptake among White individuals and those with higher educational levels and lower uptake among Black individuals and those with lower educational attainment. Among tested patients, females predominated, particularly those with early-onset breast cancer (age ≤49 years). Variants of uncertain significance were most frequent (45.7%), followed by negative results (32.6%) and pathogenic variants (21.7%). Genetic heterogeneity was observed, with BRCA1, TP53, PMS2, and BRCA2 most frequently altered. CONCLUSION: Genetic testing uptake differed by sociodemographic characteristics, particularly educational level and race/skin color. Testing primarily involved females with early-onset breast cancer and revealed substantial genetic heterogeneity, particularly involving BRCA1, TP53, PMS2, and BRCA2. Variants of uncertain significance were the most frequent finding (45.7%), highlighting challenges in genetic test interpretation.",
@@ -9016,7 +9493,17 @@
   "sources": [
    "PubMed"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-17T01:46:30+00:00",
+   "key_findings": [
+    "A 22,981-bp tandem duplication in the MSH2 gene was identified in multiple Lynch syndrome families.",
+    "The duplication was found to cause aberrant splicing and loss of function, supporting a likely pathogenic classification.",
+    "The mutation was identified as a UK founder mutation, estimated to have arisen around 8 generations ago."
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "Researchers used long-read sequencing and RNA analysis to study a rare genetic mutation in the MSH2 gene, which is associated with Lynch syndrome. They found that the mutation was likely pathogenic and identified a potential UK founder mutation. This study helps to clarify the diagnosis and management of Lynch syndrome.",
+   "why_it_matters": "This study's findings could matter for ImpactOmics products by providing more accurate and reliable variant interpretation for patients with Lynch syndrome, ultimately leading to better diagnosis and management of the condition."
+  },
   "title": "RNA and long-read sequencing establish the pathogenicity of an MSH2 exons 1-6 duplication: Characterisation of a potential UK founder mutation.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43171987/"
  },
@@ -9334,6 +9821,46 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43173153/"
  },
  {
+  "abstract": "BACKGROUND: NBEAL2 deficiency is classically recognized as the molecular basis of gray platelet syndrome, a congenital macrothrombocytopenic bleeding disorder caused by defective platelet α-granule biogenesis. However, emerging evidence indicates that NBEAL2 also contributes to immune homeostasis, particularly through regulation of CTLA-4 expression in activated conventional T cells. We aimed to characterize the clinical, genetic, and immunophenotypic features of two siblings with a novel homozygous NBEAL2 frameshift variant and to describe immune and clinical findings following abatacept (CTLA-4-Ig) treatment. METHODS: Twin siblings from a consanguineous family with gray platelet syndrome and immune dysregulation underwent clinical evaluation by whole-exome sequencing, routine and advanced flow cytometric immunophenotyping, and activation-induced CTLA-4 expression analysis. CTLA-4 expression was assessed separately in FOXP3+ regulatory T cells (Treg) and FOXP3- effector/conventional CD4+ T cells after in vitro stimulation under the anti CD2/CD3/CD28 containing T cell activation bead at a bead-to-cell ratio of 1:2. Immune activation markers, including CD4+PD-1+ T cells and CD4+CXCR5+PD-1+ circulating T follicular helper (Tfh) cells, were evaluated before and at 6 months after abatacept therapy. Following initiation of monthly abatacept therapy, clinical, and immunophenotypic findings were assessed during 12 months of follow-up. RESULTS: Both siblings had chronic macrothrombocytopenia, splenomegaly, intermittent lymphadenopathy, hypergammaglobulinemia, elevated vitamin B12 levels. Whole-exome sequencing identified a novel homozygous NBEAL2 frameshift variant, c.3664del; p.Gln1222SerfsTer16. Treg frequencies were normal in both patients. Following stimulation, CTLA-4 expression in Tregs was comparable to that in healthy controls, whereas expression in conventional CD4+ T cells was reduced. Compared with baseline, both patients showed decreased frequencies of CD4+PD-1+ T cells and CD4+CXCR5+PD-1+ circulating T follicular helper cells at 6 months of abatacept therapy. At 12 months, naïve T-cell frequencies had increased, and CD21lowCD38low B-cell frequencies had decreased. Clinically, macrothrombocytopenia and splenomegaly persisted, but spleen size, leukocyte and neutrophil counts, bleeding, and abdominal fullness showed modest improvement. CONCLUSIONS: These findings extend the genetic spectrum of NBEAL2 deficiency and demonstrate reduced activation-induced CTLA-4 expression in conventional CD4+ T cells with preserved expression in Tregs. To our knowledge, this is the first longitudinal report documenting immunophenotypic changes alongside a generally stable clinical course during abatacept treatment in NBEAL2 deficiency.",
+  "authors": [
+   "Celebi Celik F",
+   "Catak FB",
+   "Catak MC",
+   "Hismiogulları A",
+   "Gunder S",
+   "Kaymakoglu G",
+   "Surucu M",
+   "Oymak Y",
+   "Hilkay Karapinar T",
+   "Segarra-Roca A",
+   "Boztug K",
+   "Gulez N"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.3389/fimmu.2026.1956368",
+  "first_source": "PubMed",
+  "id": "c70d76fdc7bfd9a5",
+  "is_preprint": false,
+  "journal": "Frontiers in immunology",
+  "matched": [
+   "exome sequencing",
+   "whole exome sequencing"
+  ],
+  "pmid": "43194872",
+  "published": "2026-12-01",
+  "relevance": 32,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "From gray platelet syndrome to CTLA-4 immune-dysregulation: first experience with abatacept in NBEAL2 deficiency.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43194872/"
+ },
+ {
   "abstract": "Pituitary gigantism is a rare disease usually due to growth hormone (GH)-secreting pituitary adenomas (PAs) occurring in children and adolescents. It has a very high rate (ca. 50%) of underlying germline genetic causes. The role of pathogenic/likely pathogenic (P/LP) variants in cancer-associated genes in the etiology of pituitary gigantism is a subject of international research. A young woman was diagnosed with a GH and prolactin-secreting pituitary macroadenoma that led to pituitary gigantism, headaches, and visual field disturbances. Her family history was positive for a malignancy of unknown histology affecting a lower limb of her deceased father. The pituitary tumor was resected via the transsphenoidal route but regrew, requiring further resection. After 3-4 years of stable pituitary disease, she developed a malignant pelvic chondrosarcoma that progressed aggressively despite multiple surgeries. Genetic studies demonstrated no established causes of pituitary gigantism. A germline pathogenic variant in TP53 was identified, which was present in the resected pituitary tumor and was accompanied by a somatic loss of heterozygosity at the TP53 locus. Histology of the pituitary tumor, like that of the chondrosarcoma, showed >90% nuclear positivity for p53 staining. A diagnosis of Li-Fraumeni syndrome (LFS) was supported by the genetic results, the chondrosarcoma, and the family history of a limb malignancy. This case shows that pituitary gigantism can be caused by TP53 P/LP variants and can present before the onset of a \"typical\" LFS core malignancy. PAs should potentially be included in the list of LFS-related intracranial tumors.",
   "authors": [
    "Mezősi E",
@@ -9483,6 +10010,53 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43168250/"
  },
  {
+  "abstract": "INTRODUCTION: The emergence of multidrug-resistant Klebsiella pneumoniae worldwide poses a major threat to treatment of hospital-acquired infections. To resolve the genomic basis of resistance in Indian clinical settings, we performed long-read whole-genome sequencing and closed genome assembly of six extensively drug-resistant (XDR) urinary isolates. Our objectives were to characterize AMR, virulence, and mobile genetic elements; place these isolates within the global phylogenetic framework of K. pneumoniae; and determine unique genomic signatures that may drive XDR phenotypes in Indian clinical settings. METHODS: Clinical K. pneumoniae isolates were isolated from urine samples of suspected urinary tract infection patients. A total of fifty-two isolates with preliminary MDR profile were subjected to antimicrobial susceptibility testing (AST), out of which only six isolates showing XDR profile were subjected to whole genome sequencing and further bioinformatic analysis. Analysis included genome annotation, plasmid reconstruction, resistance and virulence determination, CRSIPR -cassette identification, pangenome and phylogenomic analysis. RESULTS: All genomes were of high quality (≥95% completeness) and confirmed as K. pneumoniae by ANI (98.75-98.92%), GGDC (91.40-92.90%), AAI (98.75-98.92%), and POCP (83.30-86.31%). Pangenome analysis with 72 globally distributed reference genomes identified 11,783 gene clusters, out of which 3,426 belonged to the core category, while 2,652 were singletons. 5,705 were accessory gene clusters, highlighting extensive genomic diversity and open pangenome architecture. Phylogenomic analysis placed four of the six isolates within ST-14 like global and ST-147/ST-231-like Asian lineages associated with OXA-type carbapenemases. These closed genomes enable high-resolution surveillance. We identified >20 plasmids (IncFII, IncFIA/FIB, IncHI1B, IncX3, ColRNAI) carrying diverse AMR genes. An IncFIB plasmid co-harbored blaNDM-5 and blaRSA1-1, a class A β-lactamase previously reported only from environmental sources. The chromosomal fosA5/fosA6 genes and the lipid A modification-related genes arnT and eptB were detected despite variable VITEK 2-reported fosfomycin results and apparent colistin susceptibility, underscoring the need for broth microdilution testing. Hybrid plasmids linking resistance and virulence were detected, and one strain (S146) revealed seven CRISPR-Cas loci. Key β-lactamase genes included plasmid-borne blaNDM-5 (Class B), blaOXA-181 (Class D), and widespread blaCTX-M-15 (Class A ESBL), with strain S106 specifically harboring four chromosomal blaCTX-M alleles. This combination confers broad resistance to nearly all β-lactam classes, posing serious therapeutic and epidemiological concerns. CONCLUSION: High-quality, plasmid-resolved genomes provide rare, structurally precise insights into the evolution of XDR K. pneumoniae in India. These findings underscore the genomic plasticity and expansive resistance spectrum of uropathogenic K. pneumoniae and highlight the need for long-read genomic surveillance and functional phenotypic validation in AMR surveillance strategies.",
+  "authors": [
+   "Pardeshi H",
+   "Ashraf Ali Namaji M",
+   "Basutkar S",
+   "Prabhu A",
+   "Patole M",
+   "Pardesi K",
+   "Dhotre D"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines",
+   "Long-read sequencing"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.3389/fmicb.2026.1916209",
+  "first_source": "PubMed",
+  "id": "8f5c0ec2044d3d1b",
+  "is_preprint": false,
+  "journal": "Frontiers in microbiology",
+  "matched": [
+   "long-read",
+   "whole genome sequencing",
+   "whole-genome sequencing"
+  ],
+  "pmid": "43195104",
+  "published": "2026-12-01",
+  "relevance": 62,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": {
+   "generated": "2026-12-17T01:45:22+00:00",
+   "key_findings": [
+    "The six extensively drug-resistant Klebsiella pneumoniae isolates had high-quality genomes with a high degree of completeness.",
+    "The isolates carried a wide range of antimicrobial resistance genes, including plasmids and chromosomal genes.",
+    "The study identified unique genomic signatures that may drive the XDR phenotype in Indian clinical settings."
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "This study used long-read whole-genome sequencing to analyze six extensively drug-resistant Klebsiella pneumoniae isolates. The researchers aimed to understand the genomic basis of resistance and virulence in these isolates. They found that these isolates had a high degree of genomic diversity and carried a wide range of antimicrobial resistance genes.",
+   "why_it_matters": "This study's findings could matter for ImpactOmics products by highlighting the importance of long-read genomic surveillance and functional phenotypic validation in antimicrobial resistance surveillance strategies. The discovery of unique genomic signatures that drive XDR phenotypes could inform the development of more effective variant-interpretation and variant-prioritization tools for rare diseases and antimicrobial resistance."
+  },
+  "title": "Long-read whole-genome sequencing reveals antimicrobial resistance, virulence determinants, plasmid architechture and pangenome diversity in extensively drug-resistant Klebsiella pneumoniae.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43195104/"
+ },
+ {
   "abstract": "BACKGROUND: Costello syndrome (CS) is a rare RASopathy that may present with prenatal overgrowth and polyhydramnios. Prenatal diagnosis by ultrasound is challenging because of phenotypic overlap with other RASopathies. METHODS: A fetus was evaluated from the first trimester because of increased nuchal translucency (NT). Serial ultrasound showed polyhydramnios, an abdominal circumference > 97th percentile, lingual protrusion suggestive of macroglossia, and enlarged kidneys. After a normal karyotype and a CNV-seq result without a pathogenic copy-number variant, trio prenatal whole-exome sequencing (WES) was performed on a subsequent amniotic fluid sample obtained after the phenotype had evolved. RESULTS: Trio-WES identified a heterozygous HRAS c.34G>A (p.Gly12Ser) variant that was not detected in parental peripheral-blood samples, supporting the diagnosis of CS. The pregnancy was terminated at 32 + 6 weeks of gestation. External examination after termination showed a thick, everted lower lip and a short mandible. The birth weight was 2700 g. CONCLUSION: This case adds to the prenatal description of CS. The main findings in this case were increased NT, an abdominal circumference > 97th percentile, polyhydramnios, lingual protrusion suggestive of macroglossia, and enlarged kidneys. After a normal karyotype and a CNV-seq result without a pathogenic copy-number variant, trio-WES identified a pathogenic HRAS variant that was not detected in parental peripheral-blood samples.",
   "authors": [
    "Chen C",
@@ -9515,6 +10089,138 @@
   "summary": null,
   "title": "Prenatal Ultrasound Findings and Molecular Diagnosis of Fetal Costello Syndrome With a De Novo HRAS c.34G>A (p.Gly12Ser) Mutation.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43188802/"
+ },
+ {
+  "abstract": "BACKGROUND: Pediatric hypertrophic cardiomyopathy (HCM) is in most children a genetically determined and highly heterogeneous condition, although secondary non-genetic causes of left ventricular hypertrophy also occur; however, population-specific genomic data and the clinical impact of family-based genetic investigations remain limited in underrepresented populations. We characterized the genetic landscape of pediatric HCM in a national referral cohort and assessed the contribution of family-based investigations to variant interpretation and clinical management. METHODS: We retrospectively analyzed 141 unrelated pediatric probands diagnosed with HCM between September 2018 and December 2023 at a national tertiary referral center in Türkiye. All underwent next-generation sequencing with targeted cardiomyopathy panels or clinical exome sequencing. Every variant was re-curated under the ACMG/AMP framework with ClinGen Sequence Variant Interpretation and gene-specific expert-panel specifications, and segregation analysis with cascade family screening was performed whenever family members were available. RESULTS: Pathogenic or likely pathogenic (P/LP) variants were identified in 52/141 probands (36.9%), whereas clinically relevant variants of uncertain significance were identified in 64/141 (45.4%). Re-curation changed 13 classifications, eight of them downgrades from likely pathogenic to uncertain significance, lowering the diagnostic yield from 44.0% to 36.9%. Fifty-four P/LP variants (40 distinct, across 10 genes) were detected, nine of them novel. MYH7 (19/52, 36.5%) and MYBPC3 (8/52, 15.4%) were the most frequently implicated genes. Phenocopy-associated disorders accounted for 16/52 (30.8%) diagnoses, and for 4/6 (66.7%) made before two years of age. Family-based investigations in 45 families evaluated 162 relatives; cascade screening identified 13 previously unrecognized affected relatives. Family-based analysis reclassified one such variant as likely pathogenic, giving a diagnosis for one further proband; in the other families segregation data constrained rather than resolved interpretation. CONCLUSIONS: Pediatric HCM demonstrates substantial genetic heterogeneity, with a significant contribution from phenocopy-associated disorders, particularly in early childhood. Comprehensive genetic testing integrated with detailed phenotyping improves diagnostic precision, and cascade family screening enables the early identification of at-risk relatives. Family-based analysis contributed to reclassification in only one family, indicating that in a consanguineous population it more often constrains than resolves variant interpretation. These findings support routine family-based investigation in pediatric HCM, principally to identify at-risk relatives.",
+  "authors": [
+   "Karacan M",
+   "Unal B",
+   "Agaoglu NB",
+   "Bulut AS",
+   "Kafali HC",
+   "Balcı N",
+   "Ergul Y",
+   "Akgun Dogan O"
+  ],
+  "categories": [
+   "ACMG/AMP variant classification",
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.3389/fcvm.2026.1831985",
+  "first_source": "PubMed",
+  "id": "719ad34458b992ff",
+  "is_preprint": false,
+  "journal": "Frontiers in cardiovascular medicine",
+  "matched": [
+   "acmg",
+   "clingen",
+   "diagnostic yield",
+   "exome sequencing",
+   "variant interpretation",
+   "variants of uncertain significance"
+  ],
+  "pmid": "43194842",
+  "published": "2026-12-01",
+  "relevance": 51,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Genetic landscape of pediatric hypertrophic cardiomyopathy: insights from a referral center.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43194842/"
+ },
+ {
+  "abstract": "Inherited cardiovascular diseases are clinically and genetically heterogeneous disorders in which rare variants, incomplete penetrance, variable expressivity, polygenic background and environmental influences collectively shape disease manifestation and progression. Although next-generation sequencing has substantially improved the identification of potentially relevant genetic variants, clinical interpretation remains challenging because of the high prevalence of variants of uncertain significance, incomplete gene-disease evidence, and ancestry imbalance in genomic databases. Recent advances in artificial intelligence (AI) and machine learning have introduced new computational approaches for cardiovascular genomics, including variant calling, structural variant detection, prediction of missense and splice effects, protein language modelling and polygenic risk assessment. However, current literature is largely fragmented across computational, genomic and clinical domains, and relatively few studies critically address how AI-based predictions can be integrated into real-world cardiovascular genetics workflows. This review provides an integrated and clinically oriented overview of AI-assisted approaches in inherited cardiovascular genomics, focusing on their biological rationale, methodological performance, validation strategies and translational applicability. We discuss variant interpretation tools, disease-specific pathogenicity models, splicing predictors, protein structure-aware algorithms and polygenic risk approaches, together with the benchmarking resources used for their evaluation, including curated variant databases, population datasets, functional assays and longitudinal biobank cohorts. Particular attention is given to persistent challenges such as ClinVar circularity, ancestry bias, heterogeneous pathogenicity definitions, gene-specific variability and the lack of prospective clinical validation. Rather than serving as autonomous diagnostic systems, AI-derived predictions should be considered complementary evidence within established ACMG/ClinGen-guided workflows and multidisciplinary clinical decision-making.",
+  "authors": [
+   "Provaznik V",
+   "Schwarzerova J",
+   "Neuwirthova J",
+   "Sitkova R",
+   "Piherova L",
+   "Reguli Š",
+   "Weckwerth W"
+  ],
+  "categories": [
+   "ACMG/AMP variant classification",
+   "AI pathogenicity prediction"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:34:46+00:00",
+  "doi": "10.3389/fdgth.2026.1927629",
+  "first_source": "PubMed",
+  "id": "3b4df3f730e947ed",
+  "is_preprint": false,
+  "journal": "Frontiers in digital health",
+  "matched": [
+   "acmg",
+   "clingen",
+   "clinvar",
+   "machine learning",
+   "missense",
+   "splicing",
+   "structural variant",
+   "variant calling",
+   "variant interpretation",
+   "variants of uncertain significance"
+  ],
+  "pmid": "43195434",
+  "published": "2026-12-01",
+  "relevance": 54,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": {
+   "generated": "2026-12-17T01:50:12+00:00",
+   "key_findings": [
+    "Variant interpretation tools and risk-stratification models are being developed for inherited cardiovascular genomics",
+    "Current literature is fragmented across computational, genomic, and clinical domains",
+    "Persistent challenges include ClinVar circularity, ancestry bias, and heterogeneous pathogenicity definitions"
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "This review assesses the use of artificial intelligence in inherited cardiovascular genomics, focusing on variant interpretation tools, risk-stratification models, and benchmarking resources. The authors discuss the benefits and challenges of AI-based approaches in cardiovascular genetics. They emphasize the need for integrating AI predictions into clinical workflows, rather than relying solely on autonomous diagnostic systems.",
+   "why_it_matters": "This review highlights the importance of considering AI-derived predictions as complementary evidence in established clinical guidelines, which could inform the development of more accurate and personalized variant-interpretation tools for ImpactOmics products."
+  },
+  "title": "Artificial intelligence in inherited cardiovascular genomics: a critical review of variant-interpretation tools, benchmarking resources and risk-stratification models.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43195434/"
+ },
+ {
+  "abstract": "BACKGROUND/OBJECTIVES: Precision oncology relies on genomic profiling to characterize tumors and to guide treatment, and yet access to a genomic profiling technology remains limited in low- and middle-income countries. We evaluated the complementary value of targeted hotspot sequencing and whole-exome sequencing (WES) in patients from Antioquia, Colombia. METHODS: Eleven tumor specimens of gastric, rectal, colon, periampullary, or pleural/pulmonary malignancies from the corresponding eleven patients were collected to generate twelve libraries, including two independently processed tissue fragments from the same tumor (T02). All underwent targeted sequencing of 50 cancer-associated genes, while WES was performed in six gastric tumors. Variants were annotated using two workflows and standardized clinical frameworks. Without matched normal tissue, all findings were considered tumor-only variants. RESULTS: Targeted sequencing generated high-depth data and identified relevant variants, including clinically significant Tier I-II alterations in rectal and pleural/pulmonary tumors. In gastric tumors, automated classification identified no Tier I-II variants; however, direct reviewing of the data indicated that this reflected tumor-specific actionability rather than the absence of pathogenic alterations, underscoring the importance of interpretation according to tumor types. Variant allele frequency and population frequency thresholds also influenced the reportable set. WES expanded the molecular landscape to identify variants and pathways involving DNA damage response, transcriptional regulation, and cancer-related signaling beyond hotspots. Thus, targeted sequencing prioritized clinically annotated alterations, whereas WES provided biological context. CONCLUSIONS: Targeted sequencing and WES provided complementary levels of genomic information, namely, focused high-depth interrogation of predefined regions and broader molecular characterization, respectively. These exploratory findings indicate the importance of and urgency for further evaluation of combined genomic profiling strategies in resource-limited settings.",
+  "authors": [
+   "Moreno L I",
+   "Cardona AF",
+   "Vasquez-Echeverri A",
+   "Pérez-Restrepo LS",
+   "Usuga J",
+   "Zapata M",
+   "Osorio JE",
+   "Hernandez-Ortiz JP"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.3389/fonc.2026.1988011",
+  "first_source": "PubMed",
+  "id": "2e64c79faa1aa9a1",
+  "is_preprint": false,
+  "journal": "Frontiers in oncology",
+  "matched": [
+   "exome sequencing",
+   "wes",
+   "whole exome sequencing"
+  ],
+  "pmid": "43194919",
+  "published": "2026-12-01",
+  "relevance": 43,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Complementary genomic profiling strategies for precision oncology in Colombia: insights from targeted and exome-based tumor analysis.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43194919/"
  },
  {
   "abstract": "BACKGROUND/OBJECTIVES: Rare diseases collectively affect an estimated 350 to 475 million people worldwide, yet patients routinely encounter fragmented, delayed, and inequitable specialty care, disproportionately impacting underserved populations. This structured narrative review examined barriers to specialty care access for rare disease patients across three aims: (1) identifying structural and systemic barriers to access, (2) examining diagnostic pathway barriers, and (3) identifying and describing care delivery models and management strategies that may improve access to specialty care. METHODS: A PubMed-only search conducted on March 10, 2026, limited to the past five years, identified 31 potential studies using terms related to \"rare disease access barriers\", \"diagnostic delay\", \"specialty care access\", and \"health disparities\". This structured narrative review used a PRISMA 2020-style flow diagram to report study selection. Following title and abstract screening and full-text review, 28 studies were included across the three aims (Aim 1, n = 12; Aim 2, n = 10; Aim 3, n = 12). RESULTS: Insurance barriers, geographic access deficits, and specialist shortages each appeared in 50% of Aim 1 studies. Diagnostic pathway barriers were reported in all Aim 2 studies, with referral delays present in 80%, provider knowledge gaps in 70%, and misdiagnosis in 60%. Among Aim 3 studies, multidisciplinary specialty centers were the most commonly identified care delivery model (33%), followed by telehealth and primary care integration (25% each). No included study directly compared these models in terms of patient outcomes. Of the 28 included studies, 14 concerned Ehlers-Danlos syndromes or hypermobility spectrum disorders. CONCLUSION: In this body of literature, which is concentrated on Ehlers-Danlos syndromes and hypermobility spectrum disorders, structural, diagnostic, and care delivery barriers frequently overlap and may create additional challenges for underserved rare disease populations. Multidisciplinary care models, telehealth, and strengthened primary care involvement may offer potential approaches to improving access, although further comparative research is needed to determine their effects on patient outcomes.",
@@ -9642,6 +10348,54 @@
   "summary": null,
   "title": "Chromodomain Helicase DNA-Binding Protein 2 (CHD2): Identification and Analysis of Two Novel Pathogenic Loci.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43189068/"
+ },
+ {
+  "abstract": "BACKGROUND AND PURPOSE: CNTNAP1-related disorder is a severe neonatal or infantile-onset inherited peripheral neuropathy commonly characterized by polyhydramnios, respiratory distress, hypotonia, hypomyelination, and intellectual disability. CHN3 (OMIM#618186) is the OMIM entry for the phenotype caused by biallelic CNTNAP1 variants. Recent comprehensive analyses have summarized 54 individuals carrying 46 unique biallelic CNTNAP1 variants. Herein we aimed to determine the underlying causative genetic factors in a Chinese family with two siblings presenting with intellectual disability, severe motor developmental delay, tremor, and dysarthria. Prenatal genetic testing was performed on the fetus by amniocentesis sampling to support informed reproductive decision-making. METHODS: Retrospective clinical data from the proband and the family members were obtained and trio whole exome sequencing (Trio-WES, including the proband and the parents) was conducted to determine the genetic causes, while Sanger sequencing was later utilized to confirm the candidate variations identified by Trio-WES. Moreover, amniocentesis was performed for prenatal molecular genetic diagnosis of the fetus on the disease-causing variants by Sanger sequencing at proper gestational ages. RESULTS: The two siblings were both clinically suspected of CNTNAP1-related disorder based on clinical symptoms and medical examination. Compound heterozygous variants in CNTNAP1, namely a maternally inherited missense variant c.2087G > C (p.Gly696Ala) and a paternally inherited missense variant c.3479A > C (p.Asp1160Ala), were identified by Trio-WES in the proband and confirmed by Sanger sequencing in the affected elder brother. According to the American College of Medical Genetics and Genomics and the Association for Molecular Pathology (ACMG/AMP) 2015 guidelines and subsequent ClinGen Sequence Variant Interpretation Working Group (ClinGen SVI) recommendations, the maternal variant c.2087G > C was classified as likely pathogenic (PM1 + PM2_Supporting + PP1_Moderate + PM3), and the paternal variant c.3479A > C was also classified as likely pathogenic (PM1 + PM2_Supporting + PP1_Moderate + PP3_Strong). Genetic testing identified compound heterozygous CNTNAP1 variants in both affected siblings, consistent with CNTNAP1-related disorder. Sanger sequencing of amniotic cell DNA revealed that the fetus carried only the paternal c.3479A > C variant and did not inherit the maternal c.2087G > C variant, indicating that the fetus did not carry the familial biallelic genotype. The family decided to continue the pregnancy after adequate genetic counseling. CONCLUSION: In conclusion, we report a Chinese family with CNTNAP1-related disorder and identified two missense variants in CNTNAP1, one of which, c.2087G > C, has not been previously reported. This family adds to the previously reported Chinese cases and provides additional long-term follow-up data. Our work supports informed reproductive decision-making through the integration of WES, genetic counseling, and prendiatal diagnosis.",
+  "authors": [
+   "Xu Q",
+   "Luo H",
+   "Yu Y",
+   "Yuan H",
+   "Chen Z",
+   "Liu D",
+   "Wang P",
+   "Pan L",
+   "Huang S",
+   "Yang B",
+   "Liu Y",
+   "Zou Y"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines",
+   "ACMG/AMP variant classification",
+   "AI pathogenicity prediction"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:01+00:00",
+  "doi": "10.3389/fmed.2026.1869189",
+  "first_source": "PubMed",
+  "id": "1085f0d8e6321aa1",
+  "is_preprint": false,
+  "journal": "Frontiers in medicine",
+  "matched": [
+   "acmg",
+   "clingen",
+   "exome sequencing",
+   "genetic diagnosis",
+   "missense",
+   "variant interpretation",
+   "wes",
+   "whole exome sequencing"
+  ],
+  "pmid": "43195098",
+  "published": "2026-12-01",
+  "relevance": 51,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Identification of compound heterozygous CNTNAP1 variants in a Chinese family with CNTNAP1-related disorder: long-term follow-up and prenatal diagnosis.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43195098/"
  },
  {
   "abstract": "BACKGROUND: Whole-genome and transcriptome sequencing (WGTS) has been introduced in paediatric oncology to improve molecular diagnostics and inform treatment, but its clinical utility in nationwide populations at primary diagnosis remains unclear. METHODS: We conducted a nationwide, population-based study including children (<18 years) with suspected solid tumours in Sweden over a 40-month period. Tumour WGTS was implemented across the six Swedish paediatric oncology centres. Results from clinically performed germline DNA analyses were included when available. Clinical impact was assessed based on diagnostic value, identification of treatment targets, and treatment modification. FINDINGS: Among 989 individuals evaluated for suspected solid malignancy, 521 (52.7%) underwent tumour whole-genome sequencing, corresponding to 550 tumour samples. Of these samples, 350 (63.6%) were also analysed by whole-transcriptome sequencing. Among the 521 individuals who underwent tumour WGTS, clinically relevant information was identified for 485 individuals (93%, 95% CI 91-95) and added clinically relevant information relative to the current baseline contemporaneous Swedish diagnostic workflow in 282 (54%, 95% CI 50-58). Germline DNA results were available for 489/521 individuals (93.9%) who underwent tumour WGTS, and variants predisposing to cancer were identified in 51/489 (10.4%). Potential treatment targets were identified in 188/521 individuals (36%, 95% CI 32-40). Treatment was modified in 52/521 individuals (10%, 95% CI 8-13), including administration of precision drugs in 33 (6%) and protocol modifications in 19 (4%). Added value varied across diagnostic groups, with the highest frequency in peripheral neuroblastic tumours. Exploratory machine-learning analysis suggested an interaction between age and diagnostic group when predicting added value. INTERPRETATION: WGTS at primary diagnosis in a nationwide population of children with suspected solid tumours is feasible and provides substantial diagnostic value, although treatment modification rates remain modest. These findings support broader implementation of genomic diagnostics in paediatric oncology. FUNDING: The study was supported by the Swedish Childhood Cancer Fund, Sweden's Ministry of Health and Social Affairs and by the Swedish Innovation Agency Vinnova.",
@@ -9792,7 +10546,17 @@
   "sources": [
    "PubMed"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-17T01:48:09+00:00",
+   "key_findings": [
+    "CNVs affect gene expression in a dosage-dependent manner in cultured amniotic fluid cells",
+    "Over half of CNVs (62.5%) showed expression changes consistent with copy number alteration",
+    "VUS cases showed directionally consistent expression changes, providing preliminary functional clues for these variants"
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "Researchers studied how copy number variations (CNVs) affect gene expression in amniotic fluid cells using RNA-Seq. They found that over half of CNVs affect gene expression in a dosage-dependent manner. The study provides new insights into the molecular mechanisms of CNVs and their impact on gene expression.",
+   "why_it_matters": "This study's findings could improve the interpretation of prenatal CNVs and enhance the accuracy of clinical variant-interpretation software, such as those developed by ImpactOmics, by providing additional clues for interpreting CNVs and their impact on gene expression."
+  },
   "title": "Transcriptomic profiling of amniotic fluid cells reveals variable expression responses to prenatal copy number variations.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43178381/"
  },
@@ -9863,6 +10627,42 @@
   "summary": null,
   "title": "The Role of Genetic Variants in Patients Undergoing Left Ventricular Assist Device Placement.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43175244/"
+ },
+ {
+  "abstract": "CONTEXT: Monogenic diabetes (MD) is a genetically and clinically heterogeneous group of diseases including maturity-onset diabetes of the young (MODY), neonatal diabetes mellitus and syndromic forms. Genetic diagnosis is crucial, since different MD subtypes require different therapeutic approaches and facilitates early recognition of associated clinical features, especially in cases of syndromic forms of MD. OBJECTIVE: To present the genetic investigation of 467 Greek patients with suspicion of MD outside infancy, carried out over a period of 6 years. DESIGN AND SETTING: Genetic analysis was performed by targeted next-generation sequencing (tNGS) panel, comprising 12 MODY and syndromic MD genes in 421 referrals. Patients were divided into 2 groups: those fulfilling MODY criteria and those with insufficient clinical data. RESULTS: The overall diagnostic rate by tNGS was 30.8%: 30.1% in frequent MODY genes and 0.7% in rare MODY subtypes. Variants of syndromic MD genes were detected in 1% of cases. Variants of uncertain significance were identified in 22.4% of cases. The diagnostic yield was similar among patients fulfilling MODY criteria and those not fulfilling them (37% vs 31%). CONCLUSION: This study provides significant insights into the genetic basis of MD in Greece. The similar diagnostic yield among patients fulfilling MODY criteria and those with incomplete clinical data suggests that broader genetic testing strategies may be justified in suspected MD. tNGS panels including syndromic diabetes genes improve diagnostic yield and enable early identification of associated comorbidities and genetic counseling.",
+  "authors": [
+   "Mertzanian A",
+   "Fylaktou I",
+   "Kontse C",
+   "Makrilakis K",
+   "Tentolouris N",
+   "Kanaka-Gantenbein C",
+   "Sertedaki A"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:35:31+00:00",
+  "doi": "10.1210/jendso/bvag274",
+  "first_source": "PubMed",
+  "id": "d09ee70d2bce1440",
+  "is_preprint": false,
+  "journal": "Journal of the Endocrine Society",
+  "matched": [
+   "diagnostic yield",
+   "genetic diagnosis",
+   "variants of uncertain significance"
+  ],
+  "pmid": "43195415",
+  "published": "2026-11-26",
+  "relevance": 27,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "The genetic basis of monogenic diabetes in Greece: results from 467 referrals to the National Reference Center.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43195415/"
  },
  {
   "abstract": "Studies indicate that a substantial fraction of brain disorder-associated CNVs lie in noncoding regions. While deep learning models perform well in resolving short-range regulatory features, they still face significant challenges in modeling global characteristics of long-range chromatin interactions spanning tens to hundreds of kilobases. Thus, accurately predicting the pathogenicity of functional noncoding CNVs associated with brain disorders remains a major challenge. We developed a novel deep learning framework, DefunCNV, which systematically achieves the prediction of pathogenicity for functional noncoding CNVs in brain disorders. DefunCNV reshapes 100 kb DNA sequences into two-dimensional feature matrices, complementing linear-sequence paradigms by reorganizing the extended sequence into a 2D layout that, together with windowed attention, captures long-range regulatory synergies that purely sequential views fragment, thereby enabling precise annotation of 552 brain-related chromatin features. Because this fixed ∼100 kb (98,304 bp) window defines the model's scope, DefunCNV is designed for CNVs within this length scale and does not directly assess very large recurrent rearrangements. Based on regulatory feature annotations, DefunCNV further constructs two datasets including a mixed coding/noncoding CNV dataset with 2638 entries and a noncoding CNV dataset with 673 entries by calculating log2 ratio differences across 552 chromatin features between reference and variant sequences. Experimental results show that DefunCNV outperforms existing tools in predicting the pathogenicity of brain-disorders-associated CNVs. The DefunCNV framework provides a novel deep learning paradigm for decoding long-range sequence epigenetic regulation and establishes a reliable computational framework for mechanistic interpretation and clinical evaluation of noncoding copy number variations in brain disorders.",
@@ -10011,7 +10811,17 @@
   "sources": [
    "PubMed"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-17T01:48:38+00:00",
+   "key_findings": [
+    "CNV-seq and trio-WES testing identified chromosomal abnormalities and copy number variations in 61 cases (11.23%) of fetuses with CHD.",
+    "The positive rate of chromosomal anomalies was higher in non-isolated CHD (20.33%) compared to isolated CHD (8.57%)",
+    "Chromosomal diagnostic yields were highest in endocardial cushion defects (41.67%) and left-sided lesions (27.78%)"
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "This study looked at the genetic causes of fetal congenital heart disease (CHD) by analyzing the DNA of 543 fetuses with CHD. They found that some fetuses had chromosomal abnormalities or copy number variations that could cause their heart defects. The study suggests that genetic testing can help diagnose CHD more accurately, especially in certain types of CHD.",
+   "why_it_matters": "This study's findings could inform the development of more accurate and effective genetic testing for fetal CHD, which could ultimately lead to better diagnosis and treatment options for affected pregnancies."
+  },
   "title": "Subtype-Specific Genetic Spectrum of Fetal Congenital Heart Disease: A Retrospective Prenatal Cohort Study.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43174347/"
  },
@@ -10249,7 +11059,17 @@
   "sources": [
    "PubMed"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-17T01:49:51+00:00",
+   "key_findings": [
+    "Developed digital PCR-based assays to detect and quantify copy number variation in CYP2A6",
+    "Discovered novel duplication structures that would have been missed by conventional methods",
+    "Found that the 3'UTR assay easily detected functionally relevant CYP2A6 alleles"
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "Researchers developed a method to detect and quantify structural variation in the CYP2A6 gene using digital PCR and Sanger sequencing. They found novel duplication structures that would have been missed by conventional methods. This is important for accurately predicting CYP2A6 phenotype and its implications for nicotine metabolism and pharmacotherapy.",
+   "why_it_matters": "This research highlights the importance of accurately genotyping CYP2A6 for predicting its phenotype and its implications for pharmacotherapy. For ImpactOmics products, this means that our variant-interpretation software should be able to detect and prioritize structural variants in CYP2A6, leading to more accurate predictions and better treatment outcomes."
+  },
   "title": "Navigating the labyrinth of CYP2A6 structural variation using dPCR and Sanger sequencing.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43151191/"
  },
@@ -10410,6 +11230,45 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43163207/"
  },
  {
+  "abstract": "Bidirectional promoters (BDPs), intergenic regions that coordinate transcription of oppositely oriented genes, pervade eukaryotic genomes, yet sequence signatures remain poorly defined. Existing approaches to BDP identification rely on distance thresholds and cannot infer activity from DNA. Here, we use Evo2, a genomic language model, to predict BDP activity and uncover sequence-encoded regulatory principles across four plant species (Arabidopsis, maize, rice, and wheat). We stratify BDPs by co-expression strength and compare Evo2-derived embeddings against k-mer profiles, transcription factor binding site matrices, and convolutional neural networks trained on sequence. Evo2 embeddings outperform all baselines, demonstrating that genomic language models capture regulatory information underlying BDP activity. Models trained on one or multiple species transfer to held-out species, and in planta validation in Spartina alterniflora confirms predicted high-activity BDPs. Sparse autoencoder analysis links Evo2 embeddings to nucleosome positioning and species-specific transcription factor landscapes, providing insight into sequence determinants underlying BDP activity . This work establishes how genomic language models can extract bidirectional promoter logic from sequence and identify conserved regulatory rules across plants.",
+  "authors": [
+   "Gao S",
+   "Yu T",
+   "Wu J",
+   "Chen S",
+   "Farooq MA",
+   "Gebrewahid TW",
+   "Geng J",
+   "Jiang Y",
+   "Huang Z",
+   "Wang J",
+   "McLachlan GJ",
+   "Li H"
+  ],
+  "categories": [
+   "Genomic foundation models & LLMs"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-17T01:36:19+00:00",
+  "doi": "10.1038/s41467-026-79328-5",
+  "first_source": "PubMed",
+  "id": "76d4e973f89b0a83",
+  "is_preprint": false,
+  "journal": "Nature communications",
+  "matched": [
+   "genomic language model"
+  ],
+  "pmid": "43193482",
+  "published": "2026-11-05",
+  "relevance": 32,
+  "sources": [
+   "PubMed"
+  ],
+  "summary": null,
+  "title": "Genomic language models decode bidirectional promoter activity and reveal conserved regulatory patterns across plant species.",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193482/"
+ },
+ {
   "abstract": "OBJECTIVES: To characterize the genomic evolution and clonal dynamics of carbapenem-resistant Pseudomonas aeruginosa (CRPA) in a German tertiary-care hospital and its wastewater system over 12 years using short- and long-read sequencing. METHODS: Ninety-two CRPA isolates (2012-2023; 52 environmental and 40 clinical) were analyzed; 61 had been short-read sequenced previously and 31 were newly sequenced by Oxford Nanopore. VITEK 2 minimum inhibitory concentrations were categorized against the European Committee on Antimicrobial Susceptibility Testing v16.1 (carbapenem breakpoints identical to v14.0, used for eligibility). Resistance genes, multilocus sequence typing and integron structure were assessed for all isolates. RESULTS: All 92 isolates were carbapenem non-susceptible, and 78 (84.8%) were resistant to imipenem and/or meropenem; 63 (68.5%) carried a confirmed carbapenemase gene within this CRPA-selected cohort, most often bla VIM-2 (56.5%). Of the nine sequence types identified by multilocus sequence typing, sequence type (ST)235 (n = 46) and ST823 (n = 35) dominated, spanning clinical and environmental sources. Long-read sequencing revealed a chromosomal duplication of a bla VIM-2-carrying class 1 integron in one 2017 ST823 isolate, the only such event among the 31 long-read assemblies. A carbapenemase-negative, meropenem-susceptible ST446 clone carrying bla OXA-848 was detected among the 2023 clinical isolates. Genotype-phenotype agreement for meropenem non-susceptibility was 73.9% (68/92; 95% confidence interval 64.1-81.8; sensitivity 74.1%, specificity 72.7%). CONCLUSION: ST235 and ST823 persisted at this institution, and ST446 was detected in 2023. About a quarter of carbapenem-resistant isolates (20/78) carried no confirmed carbapenemase, so non-carbapenemase mechanisms contribute substantially. Hospital wastewater is a potential environmental reservoir for multidrug-resistant CRPA; neither evolution nor transmission within it could be demonstrated, and multicenter studies with serial paired sampling are needed.",
   "authors": [
    "Bari AK",
@@ -10480,7 +11339,17 @@
   "sources": [
    "PubMed"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-17T01:46:09+00:00",
+   "key_findings": [
+    "Somatic variants of uncertain significance are common in cancer treatment",
+    "Deep learning models can aid in prioritization but not replace human review",
+    "Different prediction models can support human tumor board reviews"
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "Researchers reviewed how to interpret somatic variants of uncertain significance in cancer treatment, focusing on using different prediction models to support human tumor board reviews. They found that deep learning models can aid in prioritization but not replace human review. The goal is to improve decision-making in cancer treatment.",
+   "why_it_matters": "This research could matter for ImpactOmics products by providing insights into how to effectively interpret and prioritize somatic variants in cancer treatment, which is crucial for our variant-interpretation and variant-prioritisation software."
+  },
   "title": "Pathogenicity scores and deep learning for somatic variants of uncertain significance interpretation in molecular tumour boards.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43165569/"
  },
@@ -10647,7 +11516,17 @@
   "sources": [
    "PubMed"
   ],
-  "summary": null,
+  "summary": {
+   "generated": "2026-12-17T01:46:55+00:00",
+   "key_findings": [
+    "Whole-genome sequencing (WGS) was used to screen 1567 individuals for reproductive risk.",
+    "A broader analysis of 113 genes increased the carrier detection rate from 6% to 40%.",
+    "Pathogenic variants were identified in 6% of participants, including couples at risk of having affected offspring."
+   ],
+   "model": "ollama:llama3.2:3b",
+   "text": "This study used whole-genome sequencing (WGS) to screen 1567 individuals for reproductive risk, identifying pathogenic variants in 6% of participants. A broader analysis of 113 genes increased the carrier detection rate to 40%. The study highlights the value of integrating preconception genetic screening into healthcare systems. This approach could reduce the burden of Mendelian disorders by raising awareness of carrier status and enabling reproductive options.",
+   "why_it_matters": "This study's findings support the development of clinical variant-interpretation and variant-prioritisation software, such as those offered by ImpactOmics, which can help healthcare providers make informed decisions about reproductive risk assessment and carrier screening."
+  },
   "title": "Clinical utility of carrier screening using whole genome sequencing (WGS) for reproductive risk assessment.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43188350/"
  },
