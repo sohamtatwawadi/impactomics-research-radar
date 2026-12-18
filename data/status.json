@@ -1,94 +1,84 @@
 {
  "job": {
   "errors": [
-   "Europe PMC (Variant prioritisation & ranking): HTTP 500 from www.ebi.ac.uk",
-   "Europe PMC (AI pathogenicity prediction): HTTP 500 from www.ebi.ac.uk",
-   "Europe PMC (CNV & structural variants): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (Clinical WGS / WES pipelines): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (Rare disease & phenotype (HPO)): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (ACMG/AMP variant classification): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (Splicing & non-coding variants): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (Long-read sequencing): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (Genomic foundation models & LLMs): HTTP 503 from www.ebi.ac.uk",
-   "bioRxiv (genomics/bioinformatics/genetics): HTTP 503 from api.biorxiv.org",
-   "medRxiv (genetic & genomic medicine): HTTP 503 from api.biorxiv.org"
+   "bioRxiv (genomics/bioinformatics/genetics): ReadTimeout contacting api.biorxiv.org"
   ],
-  "failed_requests": 11,
-  "finished": "2026-12-17T01:50:12+00:00",
-  "host": "runnervm5g69j",
-  "http_requests": 85,
-  "id": "66a8c82f46df",
+  "failed_requests": 1,
+  "finished": "2026-12-18T07:16:52+00:00",
+  "host": "runnervmee2he",
+  "http_requests": 58,
+  "id": "e78876430319",
   "kind": "scheduled",
   "message": "Completed with some source failures",
   "progress": 100,
   "source_results": [
    {
-    "found": 3,
-    "new": 0,
+    "found": 7,
+    "new": 2,
     "query": "Variant prioritisation & ranking",
-    "seconds": 0.7,
+    "seconds": 0.8,
     "source": "PubMed",
     "status": "ok"
    },
    {
-    "error": "HTTP 500 from www.ebi.ac.uk",
-    "found": 0,
-    "query": "Variant prioritisation & ranking",
-    "seconds": 13.6,
-    "source": "Europe PMC",
-    "status": "failed"
-   },
-   {
-    "found": 3,
+    "found": 7,
     "new": 0,
     "query": "Variant prioritisation & ranking",
-    "seconds": 0.7,
-    "source": "OpenAlex",
-    "status": "ok"
-   },
-   {
-    "found": 0,
-    "new": 0,
-    "query": "AI pathogenicity prediction",
-    "seconds": 0.2,
-    "source": "PubMed",
-    "status": "ok"
-   },
-   {
-    "error": "HTTP 500 from www.ebi.ac.uk",
-    "found": 0,
-    "query": "AI pathogenicity prediction",
-    "seconds": 13.7,
+    "seconds": 3.8,
     "source": "Europe PMC",
-    "status": "failed"
-   },
-   {
-    "found": 5,
-    "new": 0,
-    "query": "AI pathogenicity prediction",
-    "seconds": 0.7,
-    "source": "OpenAlex",
     "status": "ok"
    },
    {
     "found": 4,
+    "new": 0,
+    "query": "Variant prioritisation & ranking",
+    "seconds": 0.8,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "AI pathogenicity prediction",
+    "seconds": 0.3,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "AI pathogenicity prediction",
+    "seconds": 2.1,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 7,
     "new": 1,
+    "query": "AI pathogenicity prediction",
+    "seconds": 0.5,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 6,
+    "new": 2,
     "query": "CNV & structural variants",
     "seconds": 0.7,
     "source": "PubMed",
     "status": "ok"
    },
    {
-    "error": "HTTP 503 from www.ebi.ac.uk",
-    "found": 0,
+    "found": 1,
+    "new": 0,
     "query": "CNV & structural variants",
-    "seconds": 13.4,
+    "seconds": 9.5,
     "source": "Europe PMC",
-    "status": "failed"
+    "status": "ok"
    },
    {
-    "found": 17,
-    "new": 0,
+    "found": 16,
+    "new": 3,
     "query": "CNV & structural variants",
     "seconds": 0.8,
     "source": "OpenAlex",
@@ -98,68 +88,68 @@
     "found": 40,
     "new": 12,
     "query": "Clinical WGS / WES pipelines",
-    "seconds": 1.3,
+    "seconds": 1.4,
     "source": "PubMed",
     "status": "ok"
    },
    {
-    "error": "HTTP 503 from www.ebi.ac.uk",
-    "found": 0,
+    "found": 27,
+    "new": 2,
     "query": "Clinical WGS / WES pipelines",
-    "seconds": 13.2,
+    "seconds": 45.0,
     "source": "Europe PMC",
-    "status": "failed"
+    "status": "ok"
+   },
+   {
+    "found": 22,
+    "new": 4,
+    "query": "Clinical WGS / WES pipelines",
+    "seconds": 0.9,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 17,
+    "new": 4,
+    "query": "Rare disease & phenotype (HPO)",
+    "seconds": 0.9,
+    "source": "PubMed",
+    "status": "ok"
    },
    {
     "found": 14,
     "new": 0,
-    "query": "Clinical WGS / WES pipelines",
-    "seconds": 0.7,
+    "query": "Rare disease & phenotype (HPO)",
+    "seconds": 2.0,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 22,
+    "new": 0,
+    "query": "Rare disease & phenotype (HPO)",
+    "seconds": 0.8,
     "source": "OpenAlex",
     "status": "ok"
    },
    {
-    "found": 10,
-    "new": 0,
-    "query": "Rare disease & phenotype (HPO)",
-    "seconds": 1.0,
+    "found": 28,
+    "new": 6,
+    "query": "ACMG/AMP variant classification",
+    "seconds": 1.5,
     "source": "PubMed",
     "status": "ok"
    },
    {
-    "error": "HTTP 503 from www.ebi.ac.uk",
-    "found": 0,
-    "query": "Rare disease & phenotype (HPO)",
-    "seconds": 13.6,
-    "source": "Europe PMC",
-    "status": "failed"
-   },
-   {
-    "found": 18,
-    "new": 0,
-    "query": "Rare disease & phenotype (HPO)",
-    "seconds": 0.9,
-    "source": "OpenAlex",
-    "status": "ok"
-   },
-   {
-    "found": 18,
+    "found": 32,
     "new": 2,
     "query": "ACMG/AMP variant classification",
-    "seconds": 1.0,
-    "source": "PubMed",
+    "seconds": 20.3,
+    "source": "Europe PMC",
     "status": "ok"
    },
    {
-    "error": "HTTP 503 from www.ebi.ac.uk",
-    "found": 0,
-    "query": "ACMG/AMP variant classification",
-    "seconds": 15.8,
-    "source": "Europe PMC",
-    "status": "failed"
-   },
-   {
-    "found": 15,
+    "found": 14,
     "new": 0,
     "query": "ACMG/AMP variant classification",
     "seconds": 0.7,
@@ -167,106 +157,106 @@
     "status": "ok"
    },
    {
-    "found": 1,
-    "new": 0,
+    "found": 5,
+    "new": 1,
     "query": "Splicing & non-coding variants",
-    "seconds": 0.6,
-    "source": "PubMed",
-    "status": "ok"
-   },
-   {
-    "error": "HTTP 503 from www.ebi.ac.uk",
-    "found": 0,
-    "query": "Splicing & non-coding variants",
-    "seconds": 14.0,
-    "source": "Europe PMC",
-    "status": "failed"
-   },
-   {
-    "found": 3,
-    "new": 0,
-    "query": "Splicing & non-coding variants",
-    "seconds": 0.5,
-    "source": "OpenAlex",
-    "status": "ok"
-   },
-   {
-    "found": 21,
-    "new": 3,
-    "query": "Long-read sequencing",
     "seconds": 1.0,
     "source": "PubMed",
     "status": "ok"
    },
    {
-    "error": "HTTP 503 from www.ebi.ac.uk",
-    "found": 0,
-    "query": "Long-read sequencing",
-    "seconds": 13.3,
+    "found": 8,
+    "new": 0,
+    "query": "Splicing & non-coding variants",
+    "seconds": 7.6,
     "source": "Europe PMC",
-    "status": "failed"
+    "status": "ok"
    },
    {
-    "found": 9,
-    "new": 0,
-    "query": "Long-read sequencing",
-    "seconds": 0.8,
+    "found": 5,
+    "new": 1,
+    "query": "Splicing & non-coding variants",
+    "seconds": 0.4,
     "source": "OpenAlex",
     "status": "ok"
-   },
-   {
-    "found": 11,
-    "new": 2,
-    "query": "Genomic foundation models & LLMs",
-    "seconds": 0.8,
-    "source": "PubMed",
-    "status": "ok"
-   },
-   {
-    "error": "HTTP 503 from www.ebi.ac.uk",
-    "found": 0,
-    "query": "Genomic foundation models & LLMs",
-    "seconds": 13.4,
-    "source": "Europe PMC",
-    "status": "failed"
    },
    {
     "found": 31,
-    "new": 0,
-    "query": "Genomic foundation models & LLMs",
-    "seconds": 0.9,
+    "new": 9,
+    "query": "Long-read sequencing",
+    "seconds": 1.2,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 30,
+    "new": 2,
+    "query": "Long-read sequencing",
+    "seconds": 2.1,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 14,
+    "new": 1,
+    "query": "Long-read sequencing",
+    "seconds": 0.6,
     "source": "OpenAlex",
     "status": "ok"
    },
    {
-    "error": "HTTP 503 from api.biorxiv.org",
+    "found": 14,
+    "new": 2,
+    "query": "Genomic foundation models & LLMs",
+    "seconds": 0.8,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 7,
+    "new": 0,
+    "query": "Genomic foundation models & LLMs",
+    "seconds": 0.5,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 36,
+    "new": 0,
+    "query": "Genomic foundation models & LLMs",
+    "seconds": 0.8,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "error": "ReadTimeout contacting api.biorxiv.org",
     "found": 0,
     "query": "genomics/bioinformatics/genetics",
-    "seconds": 214.9,
+    "seconds": 131.4,
     "source": "bioRxiv",
     "status": "failed"
    },
    {
-    "error": "HTTP 503 from api.biorxiv.org",
-    "found": 0,
+    "found": 20,
+    "new": 5,
     "query": "genetic & genomic medicine",
-    "seconds": 273.8,
+    "seconds": 391.6,
     "source": "medRxiv",
-    "status": "failed"
+    "status": "ok"
    }
   ],
-  "started": "2026-12-17T01:34:15+00:00",
+  "started": "2026-12-18T07:01:13+00:00",
   "stats": {
-   "discarded_low_relevance": 107,
-   "failed_queries": 11,
-   "new_papers": 20,
+   "discarded_low_relevance": 236,
+   "failed_queries": 1,
+   "new_papers": 59,
    "queries": 29,
-   "seen": 77,
+   "seen": 116,
    "summarised": 12,
    "summary_failures": 0,
    "window": [
-    "2026-12-14",
-    "2026-12-17"
+    "2026-12-15",
+    "2026-12-18"
    ]
   },
   "status": "partial",
@@ -274,35 +264,25 @@
  },
  "last_run": {
   "errors": [
-   "Europe PMC (Variant prioritisation & ranking): HTTP 500 from www.ebi.ac.uk",
-   "Europe PMC (AI pathogenicity prediction): HTTP 500 from www.ebi.ac.uk",
-   "Europe PMC (CNV & structural variants): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (Clinical WGS / WES pipelines): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (Rare disease & phenotype (HPO)): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (ACMG/AMP variant classification): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (Splicing & non-coding variants): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (Long-read sequencing): HTTP 503 from www.ebi.ac.uk",
-   "Europe PMC (Genomic foundation models & LLMs): HTTP 503 from www.ebi.ac.uk",
-   "bioRxiv (genomics/bioinformatics/genetics): HTTP 503 from api.biorxiv.org",
-   "medRxiv (genetic & genomic medicine): HTTP 503 from api.biorxiv.org"
+   "bioRxiv (genomics/bioinformatics/genetics): ReadTimeout contacting api.biorxiv.org"
   ],
-  "failed_queries": 11,
-  "failed_requests": 11,
-  "finished": "2026-12-17T01:50:12+00:00",
+  "failed_queries": 1,
+  "failed_requests": 1,
+  "finished": "2026-12-18T07:16:52+00:00",
   "kind": "scheduled",
-  "new_papers": 20,
+  "new_papers": 59,
   "status": "partial",
   "summarised": 12
  },
- "last_success": "2026-12-17T01:50:12+00:00",
- "next_run": "2026-12-18T07:00:00+05:30",
+ "last_success": "2026-12-18T07:16:52+00:00",
+ "next_run": "2026-12-19T07:00:00+05:30",
  "schedule": {
   "frequency": "daily",
   "time_ist": "07:00",
   "weekly_day": "mon"
  },
- "summarised_total": 37,
+ "summarised_total": 49,
  "timezone": "Asia/Kolkata",
- "total_papers": 304,
- "updated": "2026-12-17T01:50:12+00:00"
+ "total_papers": 363,
+ "updated": "2026-12-18T07:16:52+00:00"
 }
