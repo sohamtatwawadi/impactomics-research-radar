@@ -1,6 +1,273 @@
 [
  {
   "errors": [
+   "OpenAlex (Variant prioritisation & ranking): HTTP 429 from api.openalex.org",
+   "OpenAlex (AI pathogenicity prediction): HTTP 429 from api.openalex.org",
+   "OpenAlex (Clinical WGS / WES pipelines): HTTP 429 from api.openalex.org",
+   "OpenAlex (Rare disease & phenotype (HPO)): HTTP 429 from api.openalex.org",
+   "OpenAlex (Long-read sequencing): HTTP 429 from api.openalex.org"
+  ],
+  "failed_requests": 5,
+  "finished": "2026-12-25T07:08:01+00:00",
+  "host": "runnervmee2he",
+  "http_requests": 86,
+  "id": "4ad35e3692b4",
+  "kind": "scheduled",
+  "message": "Completed with some source failures",
+  "progress": 100,
+  "source_results": [
+   {
+    "found": 1,
+    "new": 0,
+    "query": "Variant prioritisation & ranking",
+    "seconds": 0.6,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 4,
+    "new": 0,
+    "query": "Variant prioritisation & ranking",
+    "seconds": 2.8,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "error": "HTTP 429 from api.openalex.org",
+    "found": 0,
+    "query": "Variant prioritisation & ranking",
+    "seconds": 90.4,
+    "source": "OpenAlex",
+    "status": "failed"
+   },
+   {
+    "found": 2,
+    "new": 0,
+    "query": "AI pathogenicity prediction",
+    "seconds": 0.6,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "AI pathogenicity prediction",
+    "seconds": 1.7,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "error": "HTTP 429 from api.openalex.org",
+    "found": 0,
+    "query": "AI pathogenicity prediction",
+    "seconds": 90.4,
+    "source": "OpenAlex",
+    "status": "failed"
+   },
+   {
+    "found": 4,
+    "new": 1,
+    "query": "CNV & structural variants",
+    "seconds": 0.7,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 6,
+    "new": 0,
+    "query": "CNV & structural variants",
+    "seconds": 4.4,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 20,
+    "new": 5,
+    "query": "CNV & structural variants",
+    "seconds": 61.1,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 40,
+    "new": 10,
+    "query": "Clinical WGS / WES pipelines",
+    "seconds": 1.0,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 23,
+    "new": 3,
+    "query": "Clinical WGS / WES pipelines",
+    "seconds": 4.6,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "error": "HTTP 429 from api.openalex.org",
+    "found": 0,
+    "query": "Clinical WGS / WES pipelines",
+    "seconds": 90.4,
+    "source": "OpenAlex",
+    "status": "failed"
+   },
+   {
+    "found": 11,
+    "new": 0,
+    "query": "Rare disease & phenotype (HPO)",
+    "seconds": 0.8,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 11,
+    "new": 0,
+    "query": "Rare disease & phenotype (HPO)",
+    "seconds": 2.7,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "error": "HTTP 429 from api.openalex.org",
+    "found": 0,
+    "query": "Rare disease & phenotype (HPO)",
+    "seconds": 90.3,
+    "source": "OpenAlex",
+    "status": "failed"
+   },
+   {
+    "found": 12,
+    "new": 0,
+    "query": "ACMG/AMP variant classification",
+    "seconds": 0.8,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 9,
+    "new": 1,
+    "query": "ACMG/AMP variant classification",
+    "seconds": 2.9,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 10,
+    "new": 0,
+    "query": "ACMG/AMP variant classification",
+    "seconds": 61.0,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 9,
+    "new": 2,
+    "query": "Splicing & non-coding variants",
+    "seconds": 0.8,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 9,
+    "new": 0,
+    "query": "Splicing & non-coding variants",
+    "seconds": 5.5,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 2,
+    "new": 0,
+    "query": "Splicing & non-coding variants",
+    "seconds": 0.5,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 32,
+    "new": 3,
+    "query": "Long-read sequencing",
+    "seconds": 1.4,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 24,
+    "new": 0,
+    "query": "Long-read sequencing",
+    "seconds": 6.4,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "error": "HTTP 429 from api.openalex.org",
+    "found": 0,
+    "query": "Long-read sequencing",
+    "seconds": 90.4,
+    "source": "OpenAlex",
+    "status": "failed"
+   },
+   {
+    "found": 4,
+    "new": 0,
+    "query": "Genomic foundation models & LLMs",
+    "seconds": 0.8,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 2,
+    "new": 0,
+    "query": "Genomic foundation models & LLMs",
+    "seconds": 1.0,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 29,
+    "new": 6,
+    "query": "Genomic foundation models & LLMs",
+    "seconds": 61.0,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 126,
+    "new": 13,
+    "query": "genomics/bioinformatics/genetics",
+    "seconds": 117.1,
+    "source": "bioRxiv",
+    "status": "ok"
+   },
+   {
+    "found": 22,
+    "new": 1,
+    "query": "genetic & genomic medicine",
+    "seconds": 36.2,
+    "source": "medRxiv",
+    "status": "ok"
+   }
+  ],
+  "started": "2026-12-25T06:49:42+00:00",
+  "stats": {
+   "discarded_low_relevance": 275,
+   "failed_queries": 5,
+   "new_papers": 45,
+   "queries": 29,
+   "seen": 97,
+   "summarised": 11,
+   "summary_failures": 0,
+   "window": [
+    "2026-12-22",
+    "2026-12-25"
+   ]
+  },
+  "status": "partial",
+  "triggered_by": "schedule"
+ },
+ {
+  "errors": [
    "bioRxiv (genomics/bioinformatics/genetics): HTTP 500 from api.biorxiv.org"
   ],
   "failed_requests": 1,
