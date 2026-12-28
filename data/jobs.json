@@ -2,6 +2,267 @@
  {
   "errors": [],
   "failed_requests": 0,
+  "finished": "2026-12-28T03:09:30+00:00",
+  "host": "runnervmee2he",
+  "http_requests": 42,
+  "id": "41e00362975a",
+  "kind": "scheduled",
+  "message": "Completed",
+  "progress": 100,
+  "source_results": [
+   {
+    "found": 0,
+    "new": 0,
+    "query": "Variant prioritisation & ranking",
+    "seconds": 0.2,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "Variant prioritisation & ranking",
+    "seconds": 0.8,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "Variant prioritisation & ranking",
+    "seconds": 0.4,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "AI pathogenicity prediction",
+    "seconds": 0.1,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "AI pathogenicity prediction",
+    "seconds": 0.1,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "AI pathogenicity prediction",
+    "seconds": 0.2,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 2,
+    "new": 0,
+    "query": "CNV & structural variants",
+    "seconds": 0.6,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "CNV & structural variants",
+    "seconds": 0.1,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 4,
+    "new": 1,
+    "query": "CNV & structural variants",
+    "seconds": 0.3,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 8,
+    "new": 0,
+    "query": "Clinical WGS / WES pipelines",
+    "seconds": 0.7,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 6,
+    "new": 0,
+    "query": "Clinical WGS / WES pipelines",
+    "seconds": 0.2,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 4,
+    "new": 1,
+    "query": "Clinical WGS / WES pipelines",
+    "seconds": 0.3,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 3,
+    "new": 0,
+    "query": "Rare disease & phenotype (HPO)",
+    "seconds": 0.6,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 3,
+    "new": 0,
+    "query": "Rare disease & phenotype (HPO)",
+    "seconds": 0.3,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 6,
+    "new": 0,
+    "query": "Rare disease & phenotype (HPO)",
+    "seconds": 0.3,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 2,
+    "new": 0,
+    "query": "ACMG/AMP variant classification",
+    "seconds": 0.6,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 4,
+    "new": 0,
+    "query": "ACMG/AMP variant classification",
+    "seconds": 0.2,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 2,
+    "new": 0,
+    "query": "ACMG/AMP variant classification",
+    "seconds": 0.3,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "Splicing & non-coding variants",
+    "seconds": 0.2,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "Splicing & non-coding variants",
+    "seconds": 0.2,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "Splicing & non-coding variants",
+    "seconds": 0.3,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 4,
+    "new": 0,
+    "query": "Long-read sequencing",
+    "seconds": 0.7,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 3,
+    "new": 0,
+    "query": "Long-read sequencing",
+    "seconds": 0.2,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 1,
+    "new": 0,
+    "query": "Long-read sequencing",
+    "seconds": 0.2,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 3,
+    "new": 0,
+    "query": "Genomic foundation models & LLMs",
+    "seconds": 0.6,
+    "source": "PubMed",
+    "status": "ok"
+   },
+   {
+    "found": 0,
+    "new": 0,
+    "query": "Genomic foundation models & LLMs",
+    "seconds": 0.1,
+    "source": "Europe PMC",
+    "status": "ok"
+   },
+   {
+    "found": 5,
+    "new": 0,
+    "query": "Genomic foundation models & LLMs",
+    "seconds": 0.3,
+    "source": "OpenAlex",
+    "status": "ok"
+   },
+   {
+    "found": 34,
+    "new": 3,
+    "query": "genomics/bioinformatics/genetics",
+    "seconds": 20.9,
+    "source": "bioRxiv",
+    "status": "ok"
+   },
+   {
+    "found": 4,
+    "new": 1,
+    "query": "genetic & genomic medicine",
+    "seconds": 1.6,
+    "source": "medRxiv",
+    "status": "ok"
+   }
+  ],
+  "started": "2026-12-28T03:08:58+00:00",
+  "stats": {
+   "discarded_low_relevance": 49,
+   "failed_queries": 0,
+   "new_papers": 6,
+   "queries": 29,
+   "seen": 31,
+   "summarised": 0,
+   "summary_failures": 0,
+   "window": [
+    "2026-12-25",
+    "2026-12-28"
+   ]
+  },
+  "status": "succeeded",
+  "triggered_by": "schedule"
+ },
+ {
+  "errors": [],
+  "failed_requests": 0,
   "finished": "2026-12-27T06:24:30+00:00",
   "host": "runnervmee2he",
   "http_requests": 42,

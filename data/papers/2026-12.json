@@ -360,6 +360,7 @@
   "published": "2027-01-01",
   "relevance": 62,
   "sources": [
+   "OpenAlex",
    "PubMed"
   ],
   "summary": {
@@ -446,6 +447,133 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/43203424/"
  },
  {
+  "abstract": "Background/Objectives: A large portion of metabolites in metabolomics datasets are poorly annotated. While machine learning methods have been developed for metabolite-pathway annotations, methods for predictive placement of metabolites within pathways are lacking. Estimating metabolic span between metabolites using reaction atom and mapped atom counts provides atom-resolution metrics for intra-network placement, which can improve the biological interoperability of metabolite data lacking metabolic network annotations, especially in metabolomics studies. Methods: We developed a computational framework for predicting metabolic span, including a deterministic reaction atom identification algorithm, a stereochemistry resolution algorithm, an optimized metabolic reaction path search algorithm, and multilayer perceptron (MLP) regression models for predicting reaction atom and mapped atom counts from the chemical structures of metabolite compound pairs. Using data from KEGG, we generated a series of machine-learning datasets for these regression modeling tasks. Results: Our reaction center classification algorithm reproduced KEGG RCLASS's manually curated annotations with 98.71% accuracy, significantly outperforming KEGG's own E-zyme tools. Our optimized path search algorithm allows for the generation of much larger machine-learning training datasets containing metabolite compound pairs separated by up to 12 reactions across networks. The best MLP models trained on our largest datasets achieved very high predictive accuracy (R-squared > 0.99) with very low error (MAE [&le;] 0.16) for both reaction atom count and mapped atom count regression. Generally, models trained on larger, stereochemistry-resolved and stereochemistry-enumerated datasets performed better than models trained on smaller datasets with some ambiguous stereochemistry. Conclusions: Our results show that metabolic span metrics can be accurately regressed from the chemical structures of metabolite compound pairs. Our work provides a potential method for relating orphan metabolites to known metabolites, allowing for precise placement of orphan metabolites within metabolic networks, which may improve the biological interpretation of incompletely annotated metabolomics datasets.",
+  "authors": [
+   "Su, E. L.",
+   "Sun, G.",
+   "Huckvale, E. D.",
+   "Moseley, H. N. B."
+  ],
+  "categories": [
+   "AI pathogenicity prediction"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-28T03:09:28+00:00",
+  "doi": "10.64898/2026.12.17.774951",
+  "first_source": "bioRxiv",
+  "id": "cba171934ae323e1",
+  "is_preprint": true,
+  "journal": "biorxiv (systems biology)",
+  "matched": [
+   "machine learning"
+  ],
+  "pmid": null,
+  "published": "2026-12-27",
+  "relevance": 32,
+  "sources": [
+   "bioRxiv"
+  ],
+  "summary": null,
+  "title": "Machine Learning Regression of Reaction and Mapped Atoms Between Metabolites Across Metabolic Networks",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774951v1"
+ },
+ {
+  "abstract": "Chronic obstructive pulmonary disease (COPD) is a leading cause of morbidity and mortality worldwide, accounting for approximately 3.4 million deaths in 2023. Although numerous COPD-associated variants have been identified, their functional consequences remain incompletely characterized, particularly for those within enhancers and promoters, limiting their potential utility in disease prevention and management. Here, using massively parallel reporter assays (MPRA), we identified 310 significant enhancer variants and 53 significant promoter variants associated with 50 protein-coding genes. Enhancer variants preferentially altered motifs associated with AP-1/ATF, ETS, GLIS2, and TEAD factors, potentially affecting signaling-responsive transcriptional programs. In contrast, promoter variants significantly affected GC-rich motifs, with some disrupting core promoter elements, including the initiator (Inr). Furthermore, multi-omics analyses prioritized putative target genes for enhancer variants, and CRISPRi-mediated repression of an endogenous enhancer significantly reduced NTN4 expression, supporting its regulatory function. Notably, 37 of the 50 promoter-associated genes (74%) were not linked to enhancer-associated variants, underscoring the complementary value of promoter variant screening. These genes were enriched in biological processes related to stimulus responses, signaling, and cell communication (27 genes, 54%), as well as clinically relevant traits involving respiratory disease biomarkers and pulmonary function (20 genes, 40%). Furthermore, 13 genes (26%) were differentially expressed in inflamed cell states derived from COPD patients. Together, these findings reveal distinct yet complementary regulatory architectures, through which enhancer and promoter variants may influence different sets of genes and contribute to inter-individual variation in COPD susceptibility. This study provides an MPRA-based framework for functionally interpreting noncoding genetic variation in complex diseases.",
+  "authors": [
+   "Wang, Y.",
+   "Zhang, Z.",
+   "Yin, Z.",
+   "Li, Z.",
+   "Zheng, G.",
+   "Wang, W.",
+   "Guo, Y.",
+   "Gu, W."
+  ],
+  "categories": [
+   "Splicing & non-coding variants"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-28T03:09:28+00:00",
+  "doi": "10.64898/2026.12.17.773522",
+  "first_source": "bioRxiv",
+  "id": "763d86ac51d7e7e5",
+  "is_preprint": true,
+  "journal": "biorxiv (genetics)",
+  "matched": [
+   "regulatory variant"
+  ],
+  "pmid": null,
+  "published": "2026-12-27",
+  "relevance": 20,
+  "sources": [
+   "bioRxiv"
+  ],
+  "summary": null,
+  "title": "Functional mapping of noncoding regulatory variants prioritizes candidate genes associated with chronic obstructive pulmonary disease",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773522v1"
+ },
+ {
+  "abstract": "Physical interactions among proteins, RNAs, and small molecules underpin cellular function, yet experimental interactome mapping remains costly, incomplete, and biased toward model organisms. Sequence-based deep learning helps prioritize candidate interactions without resolved structures, but existing web tools expose fixed, single-task architectures that prevent redesign, species-specific retraining, or uncertainty assessment. We present Deep-Interact Studio, a unified web platform shifting sequence-based interaction prediction to a modular, comparative, and interpretable workflow. Spanning protein-protein, RNA-protein, and drug-target interactions, it pairs pretrained biomolecular language models with user-defined neural architectures and optional low-rank adaptation (LoRA) for layer-by-layer model design, hyperparameter tuning, and custom training across model and non-model organisms. The platform automatically audits datasets for duplicate, symmetric, and entity-overlapping pairs, supports entity-disjoint and homology-clustered validation, and compares models across training and inference using per-pair disagreement, modality attribution, latent-space visualization, and interaction hub analysis. Under cross-validation, platform-built models match published benchmarks, achieving AUROCs of 0.993 for protein-protein, 0.978 for RNA-protein, and 0.906 for drug-target interactions while enabling rigorous generalization testing and consensus candidate prioritization. Deep-Interact Studio is freely available at https://deepinteract.compbiosysnbu.in/ under the Apache 2.0 license, requiring neither registration nor local installation.",
+  "authors": [
+   "Sarkar, D.",
+   "Bardhan, K.",
+   "Sarkar, C."
+  ],
+  "categories": [
+   "AI pathogenicity prediction"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-28T03:09:28+00:00",
+  "doi": "10.64898/2026.07.02.736034",
+  "first_source": "bioRxiv",
+  "id": "511e0a8221d85235",
+  "is_preprint": true,
+  "journal": "biorxiv (bioinformatics)",
+  "matched": [
+   "deep learning"
+  ],
+  "pmid": null,
+  "published": "2026-12-27",
+  "relevance": 22,
+  "sources": [
+   "bioRxiv"
+  ],
+  "summary": null,
+  "title": "Deep-Interact Studio: Adaptable Deep Learning Architectures for Biomolecular Interactions Across Diverse Proteomes",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.07.02.736034v2"
+ },
+ {
+  "abstract": "Abstract Background: Small-sample studies (e.g., rare diseases) are fundamentally constrained by limited cohort sizes. Traditional methods require large samples to achieve statistical power, which may result in many signals being undetected, thereby hindering mechanistic exploration and biomarker discovery. Methods: We developed a GNN-PU-virtual knockout framework specifically designed for small-sample epigenomics. A disease-specific co-methylation network was constructed, and a graph attention network was trained to predict genome-wide CpG pathogenicity, followed by virtual knockout validation of candidate loci. Using Sotos syndrome as a proof-of-principle, we demonstrate the framework's ability to uncover hidden drivers beyond the reach of traditional methods. Results: The model achieved an AUC of 0.744 and identified 831 high-confidence novel CpGs not detected by traditional methods, of which 57.6% were uniquely detected by GNN-PU. In male samples, virtual knockout revealed the three strongest candidates on the X chromosome (|Cohen's d| > 1.9), adjacent to TAZ, G6PD, and IKBKG. Sequence analysis showed enrichment of CTCF/SP/KLF motifs, suggesting that Alu elements may serve as regulatory platforms. Pathway enrichment analysis suggested the possible involvement of semaphorin-plexin signaling and Th1/Th2 differentiation. Conclusions: In male samples, we identified X-chromosomal epigenetic hotspots and propose four testable hypotheses: X-chromosomal 'regulatory hotspots' coordinately influence multiple genes; NSD1 mutations exert bidirectional methylation effects; Alu elements may serve as regulatory platforms; and neuro-immune crosstalk may be dysregulated. Methodologically, 57.6% of novel candidates were missed by traditional methods, suggesting an advantage of this framework in detecting subtle signals. Clinically, X-chromosomal hotspots may serve as screening biomarkers in male patients, and the functions of TAZ and G6PD suggest the potential value of antioxidant interventions. These findings require validation in independent cohorts.",
+  "authors": [
+   "Wang, T.",
+   "Wang, T.",
+   "Wang, J.",
+   "Li, J."
+  ],
+  "categories": [
+   "Rare disease & phenotype (HPO)"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-28T03:09:30+00:00",
+  "doi": "10.64898/2026.12.24.26371433",
+  "first_source": "medRxiv",
+  "id": "3d33ef060b118df5",
+  "is_preprint": true,
+  "journal": "medrxiv (genetic and genomic medicine)",
+  "matched": [
+   "rare disease"
+  ],
+  "pmid": null,
+  "published": "2026-12-27",
+  "relevance": 28,
+  "sources": [
+   "medRxiv"
+  ],
+  "summary": null,
+  "title": "A GNN-PU framework with virtual knockout for small-sample rare disease epigenomics",
+  "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371433v1"
+ },
+ {
   "abstract": "Primary mitochondrial disease (PMD) is often diagnosed years after symptom onset, and the delay seems to build up before anyone suspects it. This review appraises artificial intelligence (AI) approaches for finding undiagnosed PMD before clinical suspicion, through three trigger streams: health record phenotypes, biomarkers and genotype-first findings. PubMed/MEDLINE, Scopus, Embase, Web of Science and Google Scholar were searched in October 2026 for primary studies from 2020 to 2026, and each was graded on a proposed five-level readiness scale. In the only cohort measuring it, the mean delay was 8.17 years from symptom onset to clinical suspicion and 1.28 years from suspicion to molecular diagnosis. Yet canonical features were first recorded only 1.8 to 4.0 years before diagnosis, so a record-based flag could realistically gain about 1 to 3 years. Existing AI tools act after suspicion and were tested in single datasets. Case-finding algorithms in other rare diseases have low sensitivity and positive predictive value (PPV), and text-mining models help only once a rare disease is suspected. Sequencing cohorts found undiagnosed mitochondrial DNA variation but linked variants to patients by manual review, and the small biomarker studies lacked independent validation. No health record prediction model for PMD has been built, and no disease-specific tool exceeded level 1. At best, about one flag in five would be correct, and each false flag burdens patients and families. Next steps are externally validated models, a prospective silent-mode pilot and a stepped-wedge trial, each reporting PPV, lead time and review workload.",
   "authors": [
    "Cherian IV",
@@ -471,6 +599,7 @@
   "published": "2026-12-26",
   "relevance": 46,
   "sources": [
+   "Europe PMC",
    "PubMed"
   ],
   "summary": null,
@@ -549,11 +678,47 @@
   "relevance": 46,
   "sources": [
    "Europe PMC",
+   "OpenAlex",
    "PubMed"
   ],
   "summary": null,
   "title": "Outlier-Based Functional Omics in the Diagnosis of Rare Movement Disorders: Progress and Opportunities.",
   "url": "https://pubmed.ncbi.nlm.nih.gov/43242352/"
+ },
+ {
+  "abstract": "Background: Variability in anti-seizure medication (ASM) response remains a major challenge in epilepsy management, particularly in familial epilepsies with heterogeneous genetic causes. Family-based genetic investigations may provide preliminary insights into genotype-associated variability in treatment outcomes. Objectives: To investigate genotype–phenotype correlations and variability in ASM response among Pakistani families with epilepsy. Methods: Six multiplex Pakistani families with epilepsy were clinically and genetically evaluated. Phenotypic assessment included seizure type, age at onset, comorbidities and treatment response. Whole exome sequencing (WES) and segregation analysis were performed. Variant interpretation was conducted using in-silico prediction tools and classified according to the American College of Medical Genetics and Genomics (ACMG) guidelines to identify candidate variants. Genotype–phenotype correlations were explored based on integrated clinical and genetic data. Results: WES and segregation analysis identified rare candidate variants in LRRK2 (p. Ser908Phe), NALCN (p. Ala1091Glu), GYS2 (c.1646-2A>G), EPB41L1 (p.His751Tyr), CACNA1A (p. Pro1177Arg) and KCNT1 (p. Arg828His) in the studied families. Intrafamilial variability was noted among individuals carrying the same segregating variant. Clinical heterogeneity included developmental delay, intellectual disability, parkinsonian features, sleep-related hypermotor epilepsy, microcephaly, hearing impairment and metabolic abnormalities. A broad spectrum of ASM response was observed across and within the six families, ranging from seizure freedom or improved control to persistent pharmacoresistance, with variability noted among affected individuals carrying the same variants. Conclusion: Rare familial variants in epilepsy-associated genes may contribute to clinical heterogeneity and variability in ASM response. This exploratory family-based study highlights potential genotype–phenotype associations in Pakistani families with epilepsy and underscores the need for validation in larger, well-characterized cohorts.",
+  "authors": [
+   "Muhammad Yasin"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines",
+   "Variant prioritisation & ranking",
+   "ACMG/AMP variant classification"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-28T03:09:02+00:00",
+  "doi": "https://doi.org/10.36721/pjps/2026.40.16667.1",
+  "first_source": "OpenAlex",
+  "id": "c30534e32ba7e11b",
+  "is_preprint": false,
+  "journal": "Pakistan Journal of Pharmaceutical Sciences",
+  "matched": [
+   "acmg",
+   "candidate variant",
+   "exome sequencing",
+   "variant interpretation",
+   "wes",
+   "whole exome sequencing"
+  ],
+  "pmid": null,
+  "published": "2026-12-26",
+  "relevance": 38,
+  "sources": [
+   "OpenAlex"
+  ],
+  "summary": null,
+  "title": "Genotype-associated variability in anti-seizure medication response in Pakistani families with epilepsy",
+  "url": "https://doi.org/10.36721/pjps/2026.40.16667.1"
  },
  {
   "abstract": "OBJECTIVES: Precision oncology relies on accurate interpretation of tumour-detected gene variants to guide personalised treatment decisions. However, interpretation of variants in context requires extensive information that is often buried within unstructured biomedical literature and obscured by inconsistent nomenclature, making manual retrieval labour-intensive and prone to omissions. In this study, our aim was to evaluate the potential of large language models (LLMs) to extract variant-treatment-cancer associations at scale from published abstracts. DESIGN: We developed Variantscape, a large-scale, automated pipeline and open-access web tool. It integrates traditional natural language processing methods with state-of-the-art LLMs to extract, standardise and analyse coassociations between genetic variants, cancer types and therapeutic interventions from published biomedical abstracts. RESULTS: From over 3.7 million abstracts published between January 2014 and October 2026, a total of 886 195 articles containing gene names were eligible for extraction. Among these, 37 895 (4.3%) mentioned a variant, cancer type and therapeutic agent together, covering 11 985 unique variants across 197 cancer types and 547 therapeutic agents. LLM verification against the abstract text confirmed at least one association in 35 224 papers, giving a literature-derived graph of 10 571 nodes and 44 644 verified edges. Canonical alterations in well-studied cancers (eg, BRAF V600E in melanoma) were strongly linked to established treatments, while several rare variants also emerged with high-confidence literature support. CONCLUSIONS: By applying LLMs to biomedical literature, Variantscape enables scalable, context-aware extraction of trilateral variant-treatment-cancer relationships. This approach supports early evidence synthesis/hypothesis generation, highlights under-recognised or rare associations for molecular tumour board preparation and offers a practical resource for accelerating discovery and supporting precision oncology research and translation.",
@@ -586,6 +751,7 @@
   "published": "2026-12-26",
   "relevance": 50,
   "sources": [
+   "OpenAlex",
    "PubMed"
   ],
   "summary": {
@@ -666,6 +832,7 @@
   "published": "2026-12-26",
   "relevance": 47,
   "sources": [
+   "Europe PMC",
    "PubMed"
   ],
   "summary": null,
@@ -790,6 +957,7 @@
   "published": "2026-12-26",
   "relevance": 46,
   "sources": [
+   "Europe PMC",
    "PubMed"
   ],
   "summary": null,
@@ -831,7 +999,8 @@
   "published": "2026-12-25",
   "relevance": 50,
   "sources": [
-   "Europe PMC"
+   "Europe PMC",
+   "OpenAlex"
   ],
   "summary": {
    "generated": "2026-12-26T07:50:38+00:00",
@@ -1214,6 +1383,43 @@
   "summary": null,
   "title": "PLM-EditBench: Disentangling Where to Edit and How to Updatein LLM-Guided Parameter Modification of Protein Language Models",
   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775061v1"
+ },
+ {
+  "abstract": "Background The Candida parapsilosis complex is a major cause of nosocomial candidemia. This study investigated the molecular epidemiology, antifungal susceptibility, and clonal transmission dynamics of this complex in a Chinese tertiary hospital, focusing on fluconazole non-wild-type Candida orthopsilosis . Methods A retrospective analysis was conducted on 210 C. parapsilosis complex isolates collected between March 2023 and October 2025. Species were delineated by internal transcribed spacer sequencing. Antifungal susceptibility testing was performed using broth microdilution. C. parapsilosis sensu stricto isolates were genotyped by Sanger-based multilocus sequence typing (MLST), supplemented by in silico analysis of public global datasets. Whole-genome sequencing (WGS) was applied to the 30 C. orthopsilosis isolates for single nucleotide variant analysis (SNV), average nucleotide identity calculation (ANI), and copy number variation analysis. The 7 C. parapsilosis sensu stricto isolates were likewise subjected to WGS to reveal potential resistance mechanisms. Results Species identification revealed 168 C. parapsilosis sensu stricto (80.0%), 30 C. orthopsilosis (14.3%), and 12 C. metapsilosis (5.7%). MLST analysis of 1,827 C. parapsilosis isolates, incorporating global data, confirmed the worldwide predominance of clonal complexes CC0 and CC1, while local C. parapsilosis isolates predominantly clustered within CC0 (ST68, ST44, ST9). Although local C. parapsilosis sensu stricto exhibited low azole resistance (driven by ERG11 mutations and CDR1B amplification), 86.7% of C. orthopsilosis isolates (26/30) were fluconazole non-wild-type. WGS demonstrated that all fluconazole non-wild-type C. orthopsilosis uniformly harbored the Erg11p Y132F substitution alongside ERG11 and CDR1 amplifications. Whole-genome SNV analysis demonstrated that the 26 fluconazole non-wild-type isolates were highly clonal, with ANI-based analyses further supporting their genomic similarity. Epidemiological network analysis traced an active intra-hospital clonal transmission chain centered in the Burn Ward A, spanning three years and disseminating to Critical Care and Hematology wards. Conclusions The high prevalence and active intra-hospital transmission of fluconazole non-wild-type C. orthopsilosis pose a significant public health threat, mandating enhanced molecular surveillance, environmental decontamination, and inter-ward screening to curb its spread.",
+  "authors": [
+   "Geng Lv",
+   "Yi-Hui Song",
+   "Jun-Tao Zhao",
+   "Si-Jia Huang",
+   "Lu-Ling Wang",
+   "Jin-Yan Liu",
+   "Ming-Jie Xiang"
+  ],
+  "categories": [
+   "Clinical WGS / WES pipelines"
+  ],
+  "competitors": [],
+  "discovered": "2026-12-28T03:09:01+00:00",
+  "doi": "https://doi.org/10.1016/j.jiph.2026.103476",
+  "first_source": "OpenAlex",
+  "id": "29b95400925447eb",
+  "is_preprint": false,
+  "journal": "Journal of Infection and Public Health",
+  "matched": [
+   "copy number variation",
+   "wgs",
+   "whole genome sequencing",
+   "whole-genome sequencing"
+  ],
+  "pmid": null,
+  "published": "2026-12-25",
+  "relevance": 31,
+  "sources": [
+   "OpenAlex"
+  ],
+  "summary": null,
+  "title": "Genomic epidemiology of the Candida parapsilosis complex and clonal dissemination of fluconazole non-wild-type Candida orthopsilosis in a Chinese tertiary hospital",
+  "url": "https://doi.org/10.1016/j.jiph.2026.103476"
  },
  {
   "abstract": "Abstract Background Very early-onset coronary artery disease (VEO-CAD), presenting in males",
@@ -6221,7 +6427,7 @@
   "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370888v1"
  },
  {
-  "abstract": "Partitioned-heritability studies have assigned complex traits to tissues, but not to regulatory layers within them. Using AlphaGenome-predicted allelic effects of 5.8 million common variants on chromatin accessibility, histone marks, transcription initiation and expression in 12 tissue groups, we partitioned heritability of 14 traits and a panel of 106 genome-wide association studies (GWAS) with stratified LD score regression. The 5% of variants with the largest predicted effects in a trait's expected tissue group carried 24% to 83% of its SNP heritability. With layers fitted jointly, heritability lay on the transcription-initiation side in brain, liver, lymphoid and myeloid annotations and was shifted toward accessibility in the stromal annotation; this shift grew with matched cell types and held within the same GWAS. Predicted annotations captured heritability beyond measured peaks and fine-mapped bulk-tissue and cell-type eQTLs, largely by locating predicted active elements; predicted effect size added information most clearly for height and bone mineral density.",
+  "abstract": "Whether sequence-based predictions inform complex-trait heritability through the location of active regulatory elements or the predicted allelic effects of variants within them is unresolved; earlier allelic-effect annotations of chromatin marks added little beyond reference-allele predictions. To address this, we built a map of SNP heritability across 12 tissue groups and six regulatory layers for 14 traits and a 106-GWAS panel, by stratified LD score regression with effect annotations (the 5% of 5.8 million common variants with the largest AlphaGenome-predicted allelic effects in each tissue group and layer). The map placed the 14 traits in expected tissues, and top-ranked effect annotations retained medians of 70% and 95% of their signal conditional on measured peaks and brain and monocyte eQTLs. In the panel, conditional on predicted activity, the signal of transcription-initiation (CAGE) effect annotations fell 90% on average, whereas chromatin-accessibility (DNase) effect annotations retained 94%; among variants of equal predicted accessibility, those with larger predicted effects carried more heritability. Much of the DNase signal lay in shared variants (top 5% in at least eight tissue groups), which carried heritability irrespective of tissue; few-group variants (at most three) carried more in trait-concordant tissues. A pre-specified evaluation in 16 Million Veteran Program GWAS replicated the DNase signal beyond predicted activity and the signal of shared variants; the tissue concordance of few-group variants was weak. These results suggest that, in sequence-based heritability maps, activity conditioning separates predicted allelic effects on chromatin accessibility from active-element location, and separating shared variants distinguishes tissue-independent signal from tissue enrichment.",
   "authors": [
    "Choi, B. H.",
    "Jeong, J."
@@ -6241,7 +6447,7 @@
   ],
   "pmid": null,
   "published": "2026-12-21",
-  "relevance": 20,
+  "relevance": 17,
   "sources": [
    "medRxiv"
   ],
