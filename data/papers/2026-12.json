@@ -315,6 +315,7 @@
   "relevance": 46,
   "sources": [
    "Europe PMC",
+   "OpenAlex",
    "PubMed"
   ],
   "summary": null,
@@ -637,6 +638,7 @@
   "relevance": 52,
   "sources": [
    "Europe PMC",
+   "OpenAlex",
    "bioRxiv"
   ],
   "summary": {
@@ -811,6 +813,7 @@
   "relevance": 41,
   "sources": [
    "Europe PMC",
+   "OpenAlex",
    "bioRxiv"
   ],
   "summary": null,
@@ -935,6 +938,7 @@
   "relevance": 33,
   "sources": [
    "Europe PMC",
+   "OpenAlex",
    "medRxiv"
   ],
   "summary": null,
@@ -1199,6 +1203,7 @@
   "relevance": 70,
   "sources": [
    "Europe PMC",
+   "OpenAlex",
    "medRxiv"
   ],
   "summary": {
@@ -13676,11 +13681,13 @@
   "matched": [
    "duplication"
   ],
-  "pmid": null,
+  "pmid": "43264273",
   "published": "2026-12-17",
   "relevance": 32,
   "sources": [
-   "OpenAlex"
+   "Europe PMC",
+   "OpenAlex",
+   "PubMed"
   ],
   "summary": null,
   "title": "3q29 duplication syndrome: a systematic review, individual-level data synthesis, and a new case with drug-resistant epilepsy",
@@ -13920,6 +13927,7 @@
   "published": "2026-12-17",
   "relevance": 53,
   "sources": [
+   "Europe PMC",
    "OpenAlex"
   ],
   "summary": {
@@ -14039,11 +14047,13 @@
    "wes",
    "whole exome sequencing"
   ],
-  "pmid": null,
+  "pmid": "43264394",
   "published": "2026-12-17",
   "relevance": 43,
   "sources": [
-   "OpenAlex"
+   "Europe PMC",
+   "OpenAlex",
+   "PubMed"
   ],
   "summary": null,
   "title": "Case Report: CUL3 and WNK1 variants in postmortem salt-retention and salt-loss phenotypes on a shared salt-handling axis",
@@ -14287,6 +14297,7 @@
   "published": "2026-12-17",
   "relevance": 35,
   "sources": [
+   "Europe PMC",
    "OpenAlex"
   ],
   "summary": null,
